@@ -4,6 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from .api import router
+from .search_api import router as retrieval_router
 from .store import ManifestError
 
 app = FastAPI(title="VeriTrace AI")
@@ -19,6 +20,7 @@ def health() -> dict[str, str]:
     return {"status": "ok"}
 
 app.include_router(router)
+app.include_router(retrieval_router)
 
 
 @app.exception_handler(ManifestError)

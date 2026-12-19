@@ -88,3 +88,22 @@ The supplied cases produce 30 documents and 72 chunks in the ignored local
 veritrace.sqlite3 database. Re-ingest after source changes. Scanned PDFs
 require separate OCR. See [ingestion documentation](docs/ingestion.md) for
 API behavior, schemas, integrity semantics, citation conventions and limits.
+
+## Phase 4 hybrid retrieval
+
+Install requirements, ingest each case, then POST /api/cases/{case_id}/index.
+Search via POST /api/cases/{case_id}/search with a JSON query, mode (semantic,
+bm25, or hybrid) and top_k. GET /api/cases/{case_id}/index-status checks
+freshness against SQLite. Index again after ingestion changes. Local Chroma
+data is Git-ignored. MiniLM runs on CPU and requires an initial model download.
+No API key is needed.
+
+See [retrieval setup and commands](docs/retrieval.md) for examples, evaluation
+and full inference tests. Run the offline benchmark from the repository root.
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.evaluate_retrieval
+```
+
+Outputs include a [performance comparison](evaluation/retrieval.md) and
+[per-query JSON](evaluation/retrieval.json). Retrieval scores measure relevance.
