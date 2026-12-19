@@ -1,0 +1,26 @@
+{
+  "header": [
+    "SYNTHETIC HACKATHON DEMO - FICTIONAL",
+    "Audit log",
+    "Mistraloom Archive / Archive monitor",
+    "CASE002 | 2026-04-07 | Times UTC unless offset shown"
+  ],
+  "events": [
+    {
+      "utc": "2026-04-07T08:17:00Z",
+      "message": "S7 entered read-only mode at 08:17 UTC."
+    },
+    {
+      "utc": "2026-04-07T08:20:00Z",
+      "message": "S7 workstation tagged W2 at login per cached receipt."
+    },
+    {
+      "utc": "2026-04-07T08:24:00Z",
+      "message": "The archive alarm fired at 08:24 UTC."
+    },
+    {
+      "utc": "2026-04-07T09:05:00Z",
+      "message": "Review request filed at 09:05 UTC."
+    }
+  ]
+}

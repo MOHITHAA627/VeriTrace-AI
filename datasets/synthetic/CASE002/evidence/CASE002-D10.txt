@@ -1,0 +1,8 @@
+SYNTHETIC HACKATHON DEMO - FICTIONAL
+Equipment bulletin
+Mistraloom Archive / Facilities office
+CASE002 | 2026-04-07 | Times UTC unless offset shown
+W2 identified a fixed desktop throughout this shift.
+W3 identified a laptop throughout this shift.
+Each session uses one workstation and exports from one accessed collection.
+The archive floor contains both Ash Room and Cedar Room.

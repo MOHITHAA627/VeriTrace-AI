@@ -1,0 +1,6 @@
+row_id,subject,field,value,notice,context
+R1,S7,exported_items,21,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE002 | 2026-04-07 | Times UTC unless offset shown
+R2,S8,exported_items,18,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE002 | 2026-04-07 | Times UTC unless offset shown
+R3,S7,collection_code,K4,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE002 | 2026-04-07 | Times UTC unless offset shown
+R4,S7,printed_pages,0,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE002 | 2026-04-07 | Times UTC unless offset shown
+R5,S8,printed_pages,6,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE002 | 2026-04-07 | Times UTC unless offset shown

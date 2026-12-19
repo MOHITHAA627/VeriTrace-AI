@@ -1,0 +1,1677 @@
+[
+  {
+    "pair_id": "CASE001-P01",
+    "case_id": "CASE001",
+    "label": "contradiction",
+    "subtype": "temporal",
+    "left": [
+      {
+        "document_id": "CASE001-D01",
+        "location": {
+          "page": 1,
+          "line": 5
+        },
+        "excerpt": "Transfer TX41 was released at 10:05 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D04",
+        "location": {
+          "json_path": "$.events[0].message"
+        },
+        "excerpt": "TX41 released at 10:08 UTC."
+      }
+    ],
+    "rationale": "Release times differ by three minutes."
+  },
+  {
+    "pair_id": "CASE001-P02",
+    "case_id": "CASE001",
+    "label": "contradiction",
+    "subtype": "numerical",
+    "left": [
+      {
+        "document_id": "CASE001-D01",
+        "location": {
+          "page": 1,
+          "line": 6
+        },
+        "excerpt": "TX41 settled for exactly 8400 LCR."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D03",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "TX41,settled_LCR,8750"
+      }
+    ],
+    "rationale": "Settlement amounts differ by 350 LCR."
+  },
+  {
+    "pair_id": "CASE001-P03",
+    "case_id": "CASE001",
+    "label": "contradiction",
+    "subtype": "location",
+    "left": [
+      {
+        "document_id": "CASE001-D01",
+        "location": {
+          "page": 1,
+          "line": 7
+        },
+        "excerpt": "The release terminal for TX41 was in North Hall."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D02",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "I saw the TX41 release terminal in South Hall during release."
+      }
+    ],
+    "rationale": "The same terminal is placed in two halls at release."
+  },
+  {
+    "pair_id": "CASE001-P04",
+    "case_id": "CASE001",
+    "label": "contradiction",
+    "subtype": "identity",
+    "left": [
+      {
+        "document_id": "CASE001-D01",
+        "location": {
+          "page": 1,
+          "line": 8
+        },
+        "excerpt": "The sole reviewer of TX41 was Nera Vossel."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D02",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "I recorded Pavo Ternil as the only reviewer of TX41."
+      }
+    ],
+    "rationale": "Two different sole reviewers are named."
+  },
+  {
+    "pair_id": "CASE001-P05",
+    "case_id": "CASE001",
+    "label": "contradiction",
+    "subtype": "sequence",
+    "left": [
+      {
+        "document_id": "CASE001-D01",
+        "location": {
+          "page": 1,
+          "line": 9
+        },
+        "excerpt": "The TX41 hold was lifted before the callback began."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D02",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "The callback started before we lifted the TX41 hold."
+      }
+    ],
+    "rationale": "The callback and hold removal are reversed."
+  },
+  {
+    "pair_id": "CASE001-P06",
+    "case_id": "CASE001",
+    "label": "contradiction",
+    "subtype": "semantic",
+    "left": [
+      {
+        "document_id": "CASE001-D01",
+        "location": {
+          "page": 1,
+          "line": 10
+        },
+        "excerpt": "No signed waiver was received for TX41."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D02",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "I personally received a signed waiver for TX41."
+      }
+    ],
+    "rationale": "Receipt of a signed waiver is denied and affirmed."
+  },
+  {
+    "pair_id": "CASE001-P07",
+    "case_id": "CASE001",
+    "label": "contradiction",
+    "subtype": "numerical",
+    "left": [
+      {
+        "document_id": "CASE001-D05",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "Pavo: Only one invoice was attached to TX41 at submission."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D07",
+        "location": {
+          "json_path": "$.events[0].message"
+        },
+        "excerpt": "TX41 submitted at 09:20 UTC with three invoices."
+      }
+    ],
+    "rationale": "One versus three invoices at submission."
+  },
+  {
+    "pair_id": "CASE001-P08",
+    "case_id": "CASE001",
+    "label": "contradiction",
+    "subtype": "semantic",
+    "left": [
+      {
+        "document_id": "CASE001-D08",
+        "location": {
+          "page": 1,
+          "line": 6
+        },
+        "excerpt": "TX41 was never flagged for risk."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D07",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "TX41 risk flag set at 09:42 UTC."
+      }
+    ],
+    "rationale": "The logged flag conflicts with the denial."
+  },
+  {
+    "pair_id": "CASE001-P09",
+    "case_id": "CASE001",
+    "label": "contradiction",
+    "subtype": "multi_document",
+    "left": [
+      {
+        "document_id": "CASE001-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "TX41,beneficiary_alias,B17"
+      },
+      {
+        "document_id": "CASE001-D06",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "B17,legal_payee,Coralquill Mill"
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D08",
+        "location": {
+          "page": 1,
+          "line": 5
+        },
+        "excerpt": "The legal payee of TX41 was Sedgehalo Press."
+      }
+    ],
+    "rationale": "Resolving B17 gives Coralquill Mill instead of Sedgehalo Press."
+  },
+  {
+    "pair_id": "CASE001-P10",
+    "case_id": "CASE001",
+    "label": "contradiction",
+    "subtype": "multi_document",
+    "left": [
+      {
+        "document_id": "CASE001-D07",
+        "location": {
+          "json_path": "$.events[2].message"
+        },
+        "excerpt": "TX41 assigned to queue Q9."
+      },
+      {
+        "document_id": "CASE001-D10",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "Q9 was exclusively the international queue all day."
+      },
+      {
+        "document_id": "CASE001-D10",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "A payment can enter only one queue on its submission date."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D08",
+        "location": {
+          "page": 1,
+          "line": 7
+        },
+        "excerpt": "TX41 went to the domestic queue."
+      }
+    ],
+    "rationale": "The exclusive Q9 assignment rules out domestic routing."
+  },
+  {
+    "pair_id": "CASE001-P11",
+    "case_id": "CASE001",
+    "label": "compatible",
+    "subtype": "timezone",
+    "left": [
+      {
+        "document_id": "CASE001-D04",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "TX41 settlement completed at 10:12 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D05",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "Pavo: TX41 finished settling at 15:42 UTC+05:30."
+      }
+    ],
+    "rationale": "15:42 minus five and a half hours is 10:12 UTC."
+  },
+  {
+    "pair_id": "CASE001-P12",
+    "case_id": "CASE001",
+    "label": "compatible",
+    "subtype": "correction",
+    "left": [
+      {
+        "document_id": "CASE001-D09",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "Draft: I estimated the TX42 fee at 25 LCR."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D09",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "Correction: I withdraw that estimate. The TX42 fee was 22 LCR."
+      }
+    ],
+    "rationale": "The estimate was explicitly withdrawn."
+  },
+  {
+    "pair_id": "CASE001-P13",
+    "case_id": "CASE001",
+    "label": "compatible",
+    "subtype": "detail",
+    "left": [
+      {
+        "document_id": "CASE001-D07",
+        "location": {
+          "json_path": "$.events[0].message"
+        },
+        "excerpt": "TX41 submitted at 09:20 UTC with three invoices."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D09",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "TX41 was submitted with multiple invoices."
+      }
+    ],
+    "rationale": "Three is multiple."
+  },
+  {
+    "pair_id": "CASE001-P14",
+    "case_id": "CASE001",
+    "label": "compatible",
+    "subtype": "different_event",
+    "left": [
+      {
+        "document_id": "CASE001-D03",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "TX41,settled_LCR,8750"
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D03",
+        "location": {
+          "row_id": "R2"
+        },
+        "excerpt": "TX42,settled_LCR,8400"
+      }
+    ],
+    "rationale": "Distinct transfers may settle for different amounts."
+  },
+  {
+    "pair_id": "CASE001-P15",
+    "case_id": "CASE001",
+    "label": "compatible",
+    "subtype": "paraphrase",
+    "left": [
+      {
+        "document_id": "CASE001-D04",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "Daily reconciliation opened at 10:31 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D08",
+        "location": {
+          "page": 1,
+          "line": 8
+        },
+        "excerpt": "The reconciliation session started at 10:31 UTC."
+      }
+    ],
+    "rationale": "Opening and starting refer to the same session."
+  },
+  {
+    "pair_id": "CASE001-P16",
+    "case_id": "CASE001",
+    "label": "compatible",
+    "subtype": "detail",
+    "left": [
+      {
+        "document_id": "CASE001-D02",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "I placed the callback from desk 6."
+      },
+      {
+        "document_id": "CASE001-D08",
+        "location": {
+          "page": 1,
+          "line": 9
+        },
+        "excerpt": "Desk 6 is on the treasury floor."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D05",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "Nera: I called from the treasury floor."
+      }
+    ],
+    "rationale": "The desk is within the stated floor."
+  },
+  {
+    "pair_id": "CASE001-P17",
+    "case_id": "CASE001",
+    "label": "compatible",
+    "subtype": "different_event",
+    "left": [
+      {
+        "document_id": "CASE001-D07",
+        "location": {
+          "json_path": "$.events[0].message"
+        },
+        "excerpt": "TX41 submitted at 09:20 UTC with three invoices."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D07",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "TX42 submitted at 09:27 UTC with one invoice."
+      }
+    ],
+    "rationale": "Invoice counts refer to different transfers."
+  },
+  {
+    "pair_id": "CASE001-P18",
+    "case_id": "CASE001",
+    "label": "compatible",
+    "subtype": "paraphrase",
+    "left": [
+      {
+        "document_id": "CASE001-D03",
+        "location": {
+          "row_id": "R2"
+        },
+        "excerpt": "TX42,settled_LCR,8400"
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D05",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "Nera: The follow-up payment TX42 cleared for 8400 LCR."
+      }
+    ],
+    "rationale": "The chat restates the ledger amount."
+  },
+  {
+    "pair_id": "CASE001-P19",
+    "case_id": "CASE001",
+    "label": "compatible",
+    "subtype": "detail",
+    "left": [
+      {
+        "document_id": "CASE001-D04",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "TX41 settlement completed at 10:12 UTC."
+      },
+      {
+        "document_id": "CASE001-D04",
+        "location": {
+          "json_path": "$.events[2].message"
+        },
+        "excerpt": "TX42 settlement completed at 10:25 UTC."
+      },
+      {
+        "document_id": "CASE001-D04",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "Daily reconciliation opened at 10:31 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D09",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "We opened reconciliation after both settlements."
+      }
+    ],
+    "rationale": "Both settlements precede reconciliation."
+  },
+  {
+    "pair_id": "CASE001-P20",
+    "case_id": "CASE001",
+    "label": "ambiguous",
+    "subtype": "ambiguous",
+    "left": [
+      {
+        "document_id": "CASE001-D01",
+        "location": {
+          "page": 1,
+          "line": 8
+        },
+        "excerpt": "The sole reviewer of TX41 was Nera Vossel."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE001-D02",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "I personally received a signed waiver for TX41."
+      }
+    ],
+    "rationale": "Receipt of a waiver does not establish who reviewed the transfer."
+  },
+  {
+    "pair_id": "CASE002-P01",
+    "case_id": "CASE002",
+    "label": "contradiction",
+    "subtype": "temporal",
+    "left": [
+      {
+        "document_id": "CASE002-D01",
+        "location": {
+          "page": 1,
+          "line": 5
+        },
+        "excerpt": "Session S7 began at 08:14 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D04",
+        "location": {
+          "json_path": "$.events[0].message"
+        },
+        "excerpt": "S7 began at 08:11 UTC."
+      }
+    ],
+    "rationale": "Session starts differ by three minutes."
+  },
+  {
+    "pair_id": "CASE002-P02",
+    "case_id": "CASE002",
+    "label": "contradiction",
+    "subtype": "numerical",
+    "left": [
+      {
+        "document_id": "CASE002-D01",
+        "location": {
+          "page": 1,
+          "line": 6
+        },
+        "excerpt": "Exactly 18 items were exported in S7."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "S7,exported_items,21"
+      }
+    ],
+    "rationale": "Export totals differ by three items."
+  },
+  {
+    "pair_id": "CASE002-P03",
+    "case_id": "CASE002",
+    "label": "contradiction",
+    "subtype": "location",
+    "left": [
+      {
+        "document_id": "CASE002-D01",
+        "location": {
+          "page": 1,
+          "line": 7
+        },
+        "excerpt": "The S7 workstation was in Cedar Room during login."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D02",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "I watched the S7 login from beside its workstation in Ash Room."
+      }
+    ],
+    "rationale": "Two rooms are given for the workstation at login."
+  },
+  {
+    "pair_id": "CASE002-P04",
+    "case_id": "CASE002",
+    "label": "contradiction",
+    "subtype": "identity",
+    "left": [
+      {
+        "document_id": "CASE002-D01",
+        "location": {
+          "page": 1,
+          "line": 8
+        },
+        "excerpt": "The sole account owner for S7 was Olin Veyro."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D02",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "I checked the directory. Iva Pelren was the only owner of the S7 account."
+      }
+    ],
+    "rationale": "Two different sole owners are listed."
+  },
+  {
+    "pair_id": "CASE002-P05",
+    "case_id": "CASE002",
+    "label": "contradiction",
+    "subtype": "sequence",
+    "left": [
+      {
+        "document_id": "CASE002-D01",
+        "location": {
+          "page": 1,
+          "line": 9
+        },
+        "excerpt": "S7 ended before the archive alarm fired."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D02",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "The archive alarm fired while S7 was still active."
+      }
+    ],
+    "rationale": "The alarm falls after closure or during the session."
+  },
+  {
+    "pair_id": "CASE002-P06",
+    "case_id": "CASE002",
+    "label": "contradiction",
+    "subtype": "semantic",
+    "left": [
+      {
+        "document_id": "CASE002-D01",
+        "location": {
+          "page": 1,
+          "line": 10
+        },
+        "excerpt": "No temporary pass was issued for S7."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D02",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "I issued a temporary pass for S7."
+      }
+    ],
+    "rationale": "Issuance of a pass is disputed."
+  },
+  {
+    "pair_id": "CASE002-P07",
+    "case_id": "CASE002",
+    "label": "contradiction",
+    "subtype": "semantic",
+    "left": [
+      {
+        "document_id": "CASE002-D05",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "Iva: S7 never entered read-only mode."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D07",
+        "location": {
+          "json_path": "$.events[0].message"
+        },
+        "excerpt": "S7 entered read-only mode at 08:17 UTC."
+      }
+    ],
+    "rationale": "The mode transition conflicts with the chat denial."
+  },
+  {
+    "pair_id": "CASE002-P08",
+    "case_id": "CASE002",
+    "label": "contradiction",
+    "subtype": "numerical",
+    "left": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R4"
+        },
+        "excerpt": "S7,printed_pages,0"
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D08",
+        "location": {
+          "page": 1,
+          "line": 6
+        },
+        "excerpt": "Six pages were printed during S7."
+      }
+    ],
+    "rationale": "Zero versus six printed pages."
+  },
+  {
+    "pair_id": "CASE002-P09",
+    "case_id": "CASE002",
+    "label": "contradiction",
+    "subtype": "multi_document",
+    "left": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "S7,collection_code,K4"
+      },
+      {
+        "document_id": "CASE002-D06",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "K4,title,Tidal Notebooks"
+      },
+      {
+        "document_id": "CASE002-D10",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "Each session uses one workstation and exports from one accessed collection."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D08",
+        "location": {
+          "page": 1,
+          "line": 5
+        },
+        "excerpt": "S7 accessed only Cloud Almanacs."
+      }
+    ],
+    "rationale": "K4 identifies Tidal Notebooks as an accessed collection in conflict with the exclusive title."
+  },
+  {
+    "pair_id": "CASE002-P10",
+    "case_id": "CASE002",
+    "label": "contradiction",
+    "subtype": "multi_document",
+    "left": [
+      {
+        "document_id": "CASE002-D07",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "S7 workstation tagged W2 at login per cached receipt."
+      },
+      {
+        "document_id": "CASE002-D10",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "W2 identified a fixed desktop throughout this shift."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D08",
+        "location": {
+          "page": 1,
+          "line": 7
+        },
+        "excerpt": "The S7 login workstation was a laptop."
+      }
+    ],
+    "rationale": "The W2 login receipt resolves to a desktop instead of a laptop."
+  },
+  {
+    "pair_id": "CASE002-P11",
+    "case_id": "CASE002",
+    "label": "compatible",
+    "subtype": "timezone",
+    "left": [
+      {
+        "document_id": "CASE002-D04",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "S7 ended at 08:29 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D05",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "Iva: S7 closed at 10:29 UTC+02:00."
+      }
+    ],
+    "rationale": "Both closures convert to 08:29 UTC."
+  },
+  {
+    "pair_id": "CASE002-P12",
+    "case_id": "CASE002",
+    "label": "compatible",
+    "subtype": "correction",
+    "left": [
+      {
+        "document_id": "CASE002-D09",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "Draft: I thought S8 printed four pages."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D09",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "Correction: I retract four. S8 printed six pages."
+      }
+    ],
+    "rationale": "The draft count was withdrawn."
+  },
+  {
+    "pair_id": "CASE002-P13",
+    "case_id": "CASE002",
+    "label": "compatible",
+    "subtype": "detail",
+    "left": [
+      {
+        "document_id": "CASE002-D04",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "S7 ended at 08:29 UTC."
+      },
+      {
+        "document_id": "CASE002-D04",
+        "location": {
+          "json_path": "$.events[2].message"
+        },
+        "excerpt": "S8 began at 08:35 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D08",
+        "location": {
+          "page": 1,
+          "line": 8
+        },
+        "excerpt": "The second session S8 started after S7 ended."
+      }
+    ],
+    "rationale": "The timestamps support the stated order."
+  },
+  {
+    "pair_id": "CASE002-P14",
+    "case_id": "CASE002",
+    "label": "compatible",
+    "subtype": "different_event",
+    "left": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "S7,exported_items,21"
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R2"
+        },
+        "excerpt": "S8,exported_items,18"
+      }
+    ],
+    "rationale": "Separate export sessions."
+  },
+  {
+    "pair_id": "CASE002-P15",
+    "case_id": "CASE002",
+    "label": "compatible",
+    "subtype": "paraphrase",
+    "left": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R4"
+        },
+        "excerpt": "S7,printed_pages,0"
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D05",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "Iva: Nothing was printed in S7."
+      }
+    ],
+    "rationale": "Nothing printed means zero pages."
+  },
+  {
+    "pair_id": "CASE002-P16",
+    "case_id": "CASE002",
+    "label": "compatible",
+    "subtype": "detail",
+    "left": [
+      {
+        "document_id": "CASE002-D02",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "I stored the paper stub in drawer D3."
+      },
+      {
+        "document_id": "CASE002-D08",
+        "location": {
+          "page": 1,
+          "line": 9
+        },
+        "excerpt": "Drawer D3 is in the west cabinet."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D09",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "The paper pass stub is in the west cabinet."
+      }
+    ],
+    "rationale": "D3 is inside the west cabinet."
+  },
+  {
+    "pair_id": "CASE002-P17",
+    "case_id": "CASE002",
+    "label": "compatible",
+    "subtype": "different_event",
+    "left": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R4"
+        },
+        "excerpt": "S7,printed_pages,0"
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R5"
+        },
+        "excerpt": "S8,printed_pages,6"
+      }
+    ],
+    "rationale": "Page counts apply to different sessions."
+  },
+  {
+    "pair_id": "CASE002-P18",
+    "case_id": "CASE002",
+    "label": "compatible",
+    "subtype": "paraphrase",
+    "left": [
+      {
+        "document_id": "CASE002-D07",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "Review request filed at 09:05 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D05",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "Olin: I filed the review request at 09:05 UTC."
+      }
+    ],
+    "rationale": "Filing times agree."
+  },
+  {
+    "pair_id": "CASE002-P19",
+    "case_id": "CASE002",
+    "label": "compatible",
+    "subtype": "detail",
+    "left": [
+      {
+        "document_id": "CASE002-D04",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "S8 ended at 08:50 UTC."
+      },
+      {
+        "document_id": "CASE002-D07",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "Review request filed at 09:05 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D09",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "The review request followed the end of S8."
+      }
+    ],
+    "rationale": "Filing occurred later."
+  },
+  {
+    "pair_id": "CASE002-P20",
+    "case_id": "CASE002",
+    "label": "ambiguous",
+    "subtype": "ambiguous",
+    "left": [
+      {
+        "document_id": "CASE002-D02",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "I checked the directory. Iva Pelren was the only owner of the S7 account."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE002-D02",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "I watched the S7 login from beside its workstation in Ash Room."
+      }
+    ],
+    "rationale": "Account ownership and physical presence do not identify the operator."
+  },
+  {
+    "pair_id": "CASE003-P01",
+    "case_id": "CASE003",
+    "label": "contradiction",
+    "subtype": "temporal",
+    "left": [
+      {
+        "document_id": "CASE003-D01",
+        "location": {
+          "page": 1,
+          "line": 5
+        },
+        "excerpt": "Load L6 arrived at 06:10 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D04",
+        "location": {
+          "json_path": "$.events[0].message"
+        },
+        "excerpt": "L6 arrived at 06:14 UTC."
+      }
+    ],
+    "rationale": "Arrival times differ by four minutes."
+  },
+  {
+    "pair_id": "CASE003-P02",
+    "case_id": "CASE003",
+    "label": "contradiction",
+    "subtype": "numerical",
+    "left": [
+      {
+        "document_id": "CASE003-D01",
+        "location": {
+          "page": 1,
+          "line": 6
+        },
+        "excerpt": "The final physical count for L6 was 92 crates."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "L6,final_crates,96"
+      }
+    ],
+    "rationale": "The final counts differ by four crates."
+  },
+  {
+    "pair_id": "CASE003-P03",
+    "case_id": "CASE003",
+    "label": "contradiction",
+    "subtype": "location",
+    "left": [
+      {
+        "document_id": "CASE003-D01",
+        "location": {
+          "page": 1,
+          "line": 7
+        },
+        "excerpt": "L6 was unloaded entirely at Bay Red."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D02",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "I saw all of L6 unloaded at Bay Blue."
+      }
+    ],
+    "rationale": "Exclusive unloading bays differ."
+  },
+  {
+    "pair_id": "CASE003-P04",
+    "case_id": "CASE003",
+    "label": "contradiction",
+    "subtype": "identity",
+    "left": [
+      {
+        "document_id": "CASE003-D01",
+        "location": {
+          "page": 1,
+          "line": 8
+        },
+        "excerpt": "The only receiving clerk for L6 was Rilo Fanet."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D02",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "Sena Lorvi was the sole receiving clerk for L6."
+      }
+    ],
+    "rationale": "The sole receiving clerks differ."
+  },
+  {
+    "pair_id": "CASE003-P05",
+    "case_id": "CASE003",
+    "label": "contradiction",
+    "subtype": "sequence",
+    "left": [
+      {
+        "document_id": "CASE003-D01",
+        "location": {
+          "page": 1,
+          "line": 9
+        },
+        "excerpt": "The L6 seal was removed before the photo was taken."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D02",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "We took the photo before removing the L6 seal."
+      }
+    ],
+    "rationale": "The seal and photo order is reversed."
+  },
+  {
+    "pair_id": "CASE003-P06",
+    "case_id": "CASE003",
+    "label": "contradiction",
+    "subtype": "semantic",
+    "left": [
+      {
+        "document_id": "CASE003-D01",
+        "location": {
+          "page": 1,
+          "line": 10
+        },
+        "excerpt": "No damage was observed during the L6 inspection."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D02",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "I observed a cracked lid during the L6 inspection."
+      }
+    ],
+    "rationale": "A cracked lid is observed damage."
+  },
+  {
+    "pair_id": "CASE003-P07",
+    "case_id": "CASE003",
+    "label": "contradiction",
+    "subtype": "semantic",
+    "left": [
+      {
+        "document_id": "CASE003-D05",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "Sena: No recount was requested for L6."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D07",
+        "location": {
+          "json_path": "$.events[0].message"
+        },
+        "excerpt": "Recount requested for L6 at 06:29 UTC."
+      }
+    ],
+    "rationale": "The scanner records a request denied by chat."
+  },
+  {
+    "pair_id": "CASE003-P08",
+    "case_id": "CASE003",
+    "label": "contradiction",
+    "subtype": "numerical",
+    "left": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R4"
+        },
+        "excerpt": "L6,expected_crates,100"
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D08",
+        "location": {
+          "page": 1,
+          "line": 6
+        },
+        "excerpt": "The planned L6 quantity was 98 crates."
+      }
+    ],
+    "rationale": "Expected quantities differ by two crates."
+  },
+  {
+    "pair_id": "CASE003-P09",
+    "case_id": "CASE003",
+    "label": "contradiction",
+    "subtype": "multi_document",
+    "left": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "L6,product_code,P8"
+      },
+      {
+        "document_id": "CASE003-D06",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "P8,product,Frost washers"
+      },
+      {
+        "document_id": "CASE003-D10",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "Each load contains only the product indicated by its registered code."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D08",
+        "location": {
+          "page": 1,
+          "line": 5
+        },
+        "excerpt": "L6 contained only Dune clips."
+      }
+    ],
+    "rationale": "P8 resolves to Frost washers, incompatible with Dune clips only."
+  },
+  {
+    "pair_id": "CASE003-P10",
+    "case_id": "CASE003",
+    "label": "contradiction",
+    "subtype": "multi_document",
+    "left": [
+      {
+        "document_id": "CASE003-D07",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "L6 assigned to storage bin H7 at 06:36 UTC."
+      },
+      {
+        "document_id": "CASE003-D10",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "Bin H7 was in the Chill zone all day."
+      },
+      {
+        "document_id": "CASE003-D10",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "Each load is assigned one storage bin in one zone."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D08",
+        "location": {
+          "page": 1,
+          "line": 7
+        },
+        "excerpt": "The assigned storage zone for L6 was Dry."
+      }
+    ],
+    "rationale": "H7 uniquely places the assignment in Chill instead of Dry."
+  },
+  {
+    "pair_id": "CASE003-P11",
+    "case_id": "CASE003",
+    "label": "compatible",
+    "subtype": "timezone",
+    "left": [
+      {
+        "document_id": "CASE003-D04",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "L6 inspection ended at 06:32 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D05",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "Sena: L6 inspection ended at 12:02 UTC+05:30."
+      }
+    ],
+    "rationale": "The local and UTC end times coincide."
+  },
+  {
+    "pair_id": "CASE003-P12",
+    "case_id": "CASE003",
+    "label": "compatible",
+    "subtype": "correction",
+    "left": [
+      {
+        "document_id": "CASE003-D09",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "Draft: I recalled 95 crates due on L7."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D09",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "Correction: I withdraw 95. We expected 94 crates on L7."
+      }
+    ],
+    "rationale": "The planner retracted the estimate."
+  },
+  {
+    "pair_id": "CASE003-P13",
+    "case_id": "CASE003",
+    "label": "compatible",
+    "subtype": "detail",
+    "left": [
+      {
+        "document_id": "CASE003-D04",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "L6 inspection ended at 06:32 UTC."
+      },
+      {
+        "document_id": "CASE003-D07",
+        "location": {
+          "json_path": "$.events[2].message"
+        },
+        "excerpt": "L6 moved to storage at 06:40 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D09",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "We moved L6 to storage after inspection."
+      }
+    ],
+    "rationale": "The move follows inspection."
+  },
+  {
+    "pair_id": "CASE003-P14",
+    "case_id": "CASE003",
+    "label": "compatible",
+    "subtype": "different_event",
+    "left": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "L6,final_crates,96"
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R2"
+        },
+        "excerpt": "L7,final_crates,92"
+      }
+    ],
+    "rationale": "Different loads have different counts."
+  },
+  {
+    "pair_id": "CASE003-P15",
+    "case_id": "CASE003",
+    "label": "compatible",
+    "subtype": "paraphrase",
+    "left": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R4"
+        },
+        "excerpt": "L6,expected_crates,100"
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D05",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "Sena: L6 was due to bring a hundred crates."
+      }
+    ],
+    "rationale": "A hundred matches 100 expected crates."
+  },
+  {
+    "pair_id": "CASE003-P16",
+    "case_id": "CASE003",
+    "label": "compatible",
+    "subtype": "detail",
+    "left": [
+      {
+        "document_id": "CASE003-D02",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "I stored the original photo in envelope E2."
+      },
+      {
+        "document_id": "CASE003-D08",
+        "location": {
+          "page": 1,
+          "line": 9
+        },
+        "excerpt": "Envelope E2 is in locker 3."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D09",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "The original photo is kept in locker 3."
+      }
+    ],
+    "rationale": "The envelope is inside the locker."
+  },
+  {
+    "pair_id": "CASE003-P17",
+    "case_id": "CASE003",
+    "label": "compatible",
+    "subtype": "different_event",
+    "left": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R4"
+        },
+        "excerpt": "L6,expected_crates,100"
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R5"
+        },
+        "excerpt": "L7,expected_crates,94"
+      }
+    ],
+    "rationale": "Plans relate to different loads."
+  },
+  {
+    "pair_id": "CASE003-P18",
+    "case_id": "CASE003",
+    "label": "compatible",
+    "subtype": "paraphrase",
+    "left": [
+      {
+        "document_id": "CASE003-D07",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "Variance form submitted at 07:25 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D05",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "Rilo: I submitted the variance form at 07:25 UTC."
+      }
+    ],
+    "rationale": "The same filing time is stated."
+  },
+  {
+    "pair_id": "CASE003-P19",
+    "case_id": "CASE003",
+    "label": "compatible",
+    "subtype": "detail",
+    "left": [
+      {
+        "document_id": "CASE003-D04",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "L6 inspection ended at 06:32 UTC."
+      },
+      {
+        "document_id": "CASE003-D04",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "L7 inspection ended at 07:10 UTC."
+      },
+      {
+        "document_id": "CASE003-D07",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "Variance form submitted at 07:25 UTC."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D08",
+        "location": {
+          "page": 1,
+          "line": 8
+        },
+        "excerpt": "Both inspections finished before the form was submitted."
+      }
+    ],
+    "rationale": "Both end times precede filing."
+  },
+  {
+    "pair_id": "CASE003-P20",
+    "case_id": "CASE003",
+    "label": "ambiguous",
+    "subtype": "ambiguous",
+    "left": [
+      {
+        "document_id": "CASE003-D01",
+        "location": {
+          "page": 1,
+          "line": 8
+        },
+        "excerpt": "The only receiving clerk for L6 was Rilo Fanet."
+      }
+    ],
+    "right": [
+      {
+        "document_id": "CASE003-D02",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "I stored the original photo in envelope E2."
+      }
+    ],
+    "rationale": "Handling a photo does not establish receiving responsibility."
+  }
+]

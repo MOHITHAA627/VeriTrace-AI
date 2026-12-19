@@ -1,0 +1,1520 @@
+[
+  {
+    "question_id": "CASE001-Q01",
+    "case_id": "CASE001",
+    "category": "single_document",
+    "question": "Which alias does the ledger list for TX41?",
+    "expected_answer": "B17",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D03"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "TX41,beneficiary_alias,B17"
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q02",
+    "case_id": "CASE001",
+    "category": "single_document",
+    "question": "What fee does the ledger show for TX41?",
+    "expected_answer": "35 LCR",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D03"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D03",
+        "location": {
+          "row_id": "R4"
+        },
+        "excerpt": "TX41,fee_LCR,35"
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q03",
+    "case_id": "CASE001",
+    "category": "single_document",
+    "question": "Which desk did Nera use for the callback?",
+    "expected_answer": "Desk 6",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D02"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D02",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "I placed the callback from desk 6."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q04",
+    "case_id": "CASE001",
+    "category": "single_document",
+    "question": "Where is B17 registered by region?",
+    "expected_answer": "East Basin",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D06"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D06",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "B17,region,East Basin"
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q05",
+    "case_id": "CASE001",
+    "category": "single_document",
+    "question": "When was TX42 submitted?",
+    "expected_answer": "09:27 UTC",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D07"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D07",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "TX42 submitted at 09:27 UTC with one invoice."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q06",
+    "case_id": "CASE001",
+    "category": "multi_document",
+    "question": "Which region corresponds to the ledger alias for TX41?",
+    "expected_answer": "East Basin via B17",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D03",
+      "CASE001-D06"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "TX41,beneficiary_alias,B17"
+      },
+      {
+        "document_id": "CASE001-D06",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "B17,region,East Basin"
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q07",
+    "case_id": "CASE001",
+    "category": "multi_document",
+    "question": "What is the combined fee using the chat for TX41 and the corrected notes for TX42?",
+    "expected_answer": "57 LCR (35 + 22)",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D05",
+      "CASE001-D09"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D05",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "Pavo: The fee for TX41 was 35 LCR."
+      },
+      {
+        "document_id": "CASE001-D09",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "Correction: I withdraw that estimate. The TX42 fee was 22 LCR."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q08",
+    "case_id": "CASE001",
+    "category": "multi_document",
+    "question": "How much higher is the TX41 register amount than the TX42 amount quoted in chat?",
+    "expected_answer": "350 LCR",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D03",
+      "CASE001-D05"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D03",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "TX41,settled_LCR,8750"
+      },
+      {
+        "document_id": "CASE001-D05",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "Nera: The follow-up payment TX42 cleared for 8400 LCR."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q09",
+    "case_id": "CASE001",
+    "category": "multi_document",
+    "question": "Which floor houses the callback desk identified by Nera?",
+    "expected_answer": "Treasury floor",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D02",
+      "CASE001-D08"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D02",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "I placed the callback from desk 6."
+      },
+      {
+        "document_id": "CASE001-D08",
+        "location": {
+          "page": 1,
+          "line": 9
+        },
+        "excerpt": "Desk 6 is on the treasury floor."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q10",
+    "case_id": "CASE001",
+    "category": "contradiction",
+    "question": "How do the recorded release times for TX41 differ?",
+    "expected_answer": "Risk reports 10:05 UTC and the gateway 10:08 UTC.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D01",
+      "CASE001-D04"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D01",
+        "location": {
+          "page": 1,
+          "line": 5
+        },
+        "excerpt": "Transfer TX41 was released at 10:05 UTC."
+      },
+      {
+        "document_id": "CASE001-D04",
+        "location": {
+          "json_path": "$.events[0].message"
+        },
+        "excerpt": "TX41 released at 10:08 UTC."
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE001-P01"
+    ]
+  },
+  {
+    "question_id": "CASE001-Q11",
+    "case_id": "CASE001",
+    "category": "contradiction",
+    "question": "Which names are given for the sole reviewer?",
+    "expected_answer": "Nera Vossel and Pavo Ternil.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D01",
+      "CASE001-D02"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D01",
+        "location": {
+          "page": 1,
+          "line": 8
+        },
+        "excerpt": "The sole reviewer of TX41 was Nera Vossel."
+      },
+      {
+        "document_id": "CASE001-D02",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "I recorded Pavo Ternil as the only reviewer of TX41."
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE001-P04"
+    ]
+  },
+  {
+    "question_id": "CASE001-Q12",
+    "case_id": "CASE001",
+    "category": "contradiction",
+    "question": "Does the memo payee match the resolved ledger alias?",
+    "expected_answer": "No. B17 maps to Coralquill Mill but the memo names Sedgehalo Press.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D03",
+      "CASE001-D06",
+      "CASE001-D08"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "TX41,beneficiary_alias,B17"
+      },
+      {
+        "document_id": "CASE001-D06",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "B17,legal_payee,Coralquill Mill"
+      },
+      {
+        "document_id": "CASE001-D08",
+        "location": {
+          "page": 1,
+          "line": 5
+        },
+        "excerpt": "The legal payee of TX41 was Sedgehalo Press."
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE001-P09"
+    ]
+  },
+  {
+    "question_id": "CASE001-Q13",
+    "case_id": "CASE001",
+    "category": "contradiction",
+    "question": "Is the memo's domestic routing consistent with the assignment?",
+    "expected_answer": "No. Q9 is international and only one queue is possible.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D07",
+      "CASE001-D08",
+      "CASE001-D10"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D07",
+        "location": {
+          "json_path": "$.events[2].message"
+        },
+        "excerpt": "TX41 assigned to queue Q9."
+      },
+      {
+        "document_id": "CASE001-D10",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "Q9 was exclusively the international queue all day."
+      },
+      {
+        "document_id": "CASE001-D10",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "A payment can enter only one queue on its submission date."
+      },
+      {
+        "document_id": "CASE001-D08",
+        "location": {
+          "page": 1,
+          "line": 7
+        },
+        "excerpt": "TX41 went to the domestic queue."
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE001-P10"
+    ]
+  },
+  {
+    "question_id": "CASE001-Q14",
+    "case_id": "CASE001",
+    "category": "timeline",
+    "question": "How long after TX41 submission was its risk flag set?",
+    "expected_answer": "22 minutes",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D07"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D07",
+        "location": {
+          "json_path": "$.events[0].message"
+        },
+        "excerpt": "TX41 submitted at 09:20 UTC with three invoices."
+      },
+      {
+        "document_id": "CASE001-D07",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "TX41 risk flag set at 09:42 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q15",
+    "case_id": "CASE001",
+    "category": "timeline",
+    "question": "Which transfer settled first and by how long?",
+    "expected_answer": "TX41 by 13 minutes",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D04"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D04",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "TX41 settlement completed at 10:12 UTC."
+      },
+      {
+        "document_id": "CASE001-D04",
+        "location": {
+          "json_path": "$.events[2].message"
+        },
+        "excerpt": "TX42 settlement completed at 10:25 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q16",
+    "case_id": "CASE001",
+    "category": "timeline",
+    "question": "How long after TX42 settlement did reconciliation open?",
+    "expected_answer": "6 minutes",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE001-D04",
+      "CASE001-D08"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE001-D04",
+        "location": {
+          "json_path": "$.events[2].message"
+        },
+        "excerpt": "TX42 settlement completed at 10:25 UTC."
+      },
+      {
+        "document_id": "CASE001-D08",
+        "location": {
+          "page": 1,
+          "line": 8
+        },
+        "excerpt": "The reconciliation session started at 10:31 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q17",
+    "case_id": "CASE001",
+    "category": "unanswerable",
+    "question": "What was the callback recipient's phone number?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q18",
+    "case_id": "CASE001",
+    "category": "unanswerable",
+    "question": "Which bank issued the beneficiary account?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q19",
+    "case_id": "CASE001",
+    "category": "unanswerable",
+    "question": "What was the closing balance of the sending account?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE001-Q20",
+    "case_id": "CASE001",
+    "category": "unanswerable",
+    "question": "What motive did the reviewer have?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q01",
+    "case_id": "CASE002",
+    "category": "single_document",
+    "question": "Which collection code appears for S7?",
+    "expected_answer": "K4",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D03"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "S7,collection_code,K4"
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q02",
+    "case_id": "CASE002",
+    "category": "single_document",
+    "question": "How many items did S8 export?",
+    "expected_answer": "18",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D03"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R2"
+        },
+        "excerpt": "S8,exported_items,18"
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q03",
+    "case_id": "CASE002",
+    "category": "single_document",
+    "question": "Where did Iva put the stub?",
+    "expected_answer": "Drawer D3",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D02"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D02",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "I stored the paper stub in drawer D3."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q04",
+    "case_id": "CASE002",
+    "category": "single_document",
+    "question": "Which workstation tag appears in the cached receipt?",
+    "expected_answer": "W2",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D07"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D07",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "S7 workstation tagged W2 at login per cached receipt."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q05",
+    "case_id": "CASE002",
+    "category": "single_document",
+    "question": "Who said they filed the review request?",
+    "expected_answer": "Olin",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D05"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D05",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "Olin: I filed the review request at 09:05 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q06",
+    "case_id": "CASE002",
+    "category": "multi_document",
+    "question": "Which shelf holds the collection coded in the S7 register?",
+    "expected_answer": "Amber 2 via K4",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D03",
+      "CASE002-D06"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "S7,collection_code,K4"
+      },
+      {
+        "document_id": "CASE002-D06",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "K4,shelf,Amber 2"
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q07",
+    "case_id": "CASE002",
+    "category": "multi_document",
+    "question": "Using the register for S7 and chat for S8, how many items were exported in total?",
+    "expected_answer": "39 items",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D03",
+      "CASE002-D05"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "S7,exported_items,21"
+      },
+      {
+        "document_id": "CASE002-D05",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "Olin: S8 exported eighteen items."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q08",
+    "case_id": "CASE002",
+    "category": "multi_document",
+    "question": "Which cabinet contains the drawer named by the attendant?",
+    "expected_answer": "West cabinet",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D02",
+      "CASE002-D08"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D02",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "I stored the paper stub in drawer D3."
+      },
+      {
+        "document_id": "CASE002-D08",
+        "location": {
+          "page": 1,
+          "line": 9
+        },
+        "excerpt": "Drawer D3 is in the west cabinet."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q09",
+    "case_id": "CASE002",
+    "category": "multi_document",
+    "question": "Using the register and corrected review notes, how many pages were printed across both sessions?",
+    "expected_answer": "6 pages (0 + 6)",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D03",
+      "CASE002-D09"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R4"
+        },
+        "excerpt": "S7,printed_pages,0"
+      },
+      {
+        "document_id": "CASE002-D09",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "Correction: I retract four. S8 printed six pages."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q10",
+    "case_id": "CASE002",
+    "category": "contradiction",
+    "question": "Which rooms are given for the S7 login workstation?",
+    "expected_answer": "Cedar Room in the report and Ash Room in the statement.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D01",
+      "CASE002-D02"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D01",
+        "location": {
+          "page": 1,
+          "line": 7
+        },
+        "excerpt": "The S7 workstation was in Cedar Room during login."
+      },
+      {
+        "document_id": "CASE002-D02",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "I watched the S7 login from beside its workstation in Ash Room."
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE002-P03"
+    ]
+  },
+  {
+    "question_id": "CASE002-Q11",
+    "case_id": "CASE002",
+    "category": "contradiction",
+    "question": "Do the pass accounts agree?",
+    "expected_answer": "No. The officer denies issuance and Iva says she issued a pass.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D01",
+      "CASE002-D02"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D01",
+        "location": {
+          "page": 1,
+          "line": 10
+        },
+        "excerpt": "No temporary pass was issued for S7."
+      },
+      {
+        "document_id": "CASE002-D02",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "I issued a temporary pass for S7."
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE002-P06"
+    ]
+  },
+  {
+    "question_id": "CASE002-Q12",
+    "case_id": "CASE002",
+    "category": "contradiction",
+    "question": "Does the collection code support the supervisor's exclusive title?",
+    "expected_answer": "No. K4 resolves to Tidal Notebooks, conflicting with Cloud Almanacs only.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D03",
+      "CASE002-D06",
+      "CASE002-D08",
+      "CASE002-D10"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "S7,collection_code,K4"
+      },
+      {
+        "document_id": "CASE002-D06",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "K4,title,Tidal Notebooks"
+      },
+      {
+        "document_id": "CASE002-D10",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "Each session uses one workstation and exports from one accessed collection."
+      },
+      {
+        "document_id": "CASE002-D08",
+        "location": {
+          "page": 1,
+          "line": 5
+        },
+        "excerpt": "S7 accessed only Cloud Almanacs."
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE002-P09"
+    ]
+  },
+  {
+    "question_id": "CASE002-Q13",
+    "case_id": "CASE002",
+    "category": "contradiction",
+    "question": "Is the laptop description consistent with the cached tag?",
+    "expected_answer": "No. W2 was a fixed desktop.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D07",
+      "CASE002-D08",
+      "CASE002-D10"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D07",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "S7 workstation tagged W2 at login per cached receipt."
+      },
+      {
+        "document_id": "CASE002-D10",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "W2 identified a fixed desktop throughout this shift."
+      },
+      {
+        "document_id": "CASE002-D08",
+        "location": {
+          "page": 1,
+          "line": 7
+        },
+        "excerpt": "The S7 login workstation was a laptop."
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE002-P10"
+    ]
+  },
+  {
+    "question_id": "CASE002-Q14",
+    "case_id": "CASE002",
+    "category": "timeline",
+    "question": "How long before S7 closure did the monitor record the alarm?",
+    "expected_answer": "5 minutes",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D04",
+      "CASE002-D07"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D07",
+        "location": {
+          "json_path": "$.events[2].message"
+        },
+        "excerpt": "The archive alarm fired at 08:24 UTC."
+      },
+      {
+        "document_id": "CASE002-D04",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "S7 ended at 08:29 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q15",
+    "case_id": "CASE002",
+    "category": "timeline",
+    "question": "What was the gap between S7 closure and S8 opening?",
+    "expected_answer": "6 minutes",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D04"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D04",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "S7 ended at 08:29 UTC."
+      },
+      {
+        "document_id": "CASE002-D04",
+        "location": {
+          "json_path": "$.events[2].message"
+        },
+        "excerpt": "S8 began at 08:35 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q16",
+    "case_id": "CASE002",
+    "category": "timeline",
+    "question": "How long after S8 ended was the review request filed?",
+    "expected_answer": "15 minutes",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE002-D04",
+      "CASE002-D07"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE002-D04",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "S8 ended at 08:50 UTC."
+      },
+      {
+        "document_id": "CASE002-D07",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "Review request filed at 09:05 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q17",
+    "case_id": "CASE002",
+    "category": "unanswerable",
+    "question": "What was the serial number of the paper pass?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q18",
+    "case_id": "CASE002",
+    "category": "unanswerable",
+    "question": "Who physically typed the S7 login?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q19",
+    "case_id": "CASE002",
+    "category": "unanswerable",
+    "question": "What was the final disciplinary decision?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE002-Q20",
+    "case_id": "CASE002",
+    "category": "unanswerable",
+    "question": "What was the byte size of the S8 export?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q01",
+    "case_id": "CASE003",
+    "category": "single_document",
+    "question": "What was the L6 product code in the register?",
+    "expected_answer": "P8",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D03"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "L6,product_code,P8"
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q02",
+    "case_id": "CASE003",
+    "category": "single_document",
+    "question": "What was the final L7 tally?",
+    "expected_answer": "92 crates",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D03"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R2"
+        },
+        "excerpt": "L7,final_crates,92"
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q03",
+    "case_id": "CASE003",
+    "category": "single_document",
+    "question": "Which envelope held the photo?",
+    "expected_answer": "E2",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D02"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D02",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "I stored the original photo in envelope E2."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q04",
+    "case_id": "CASE003",
+    "category": "single_document",
+    "question": "Which bin was assigned to L6?",
+    "expected_answer": "H7",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D07"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D07",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "L6 assigned to storage bin H7 at 06:36 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q05",
+    "case_id": "CASE003",
+    "category": "single_document",
+    "question": "Who reported submitting the variance form in chat?",
+    "expected_answer": "Rilo",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D05"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D05",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "Rilo: I submitted the variance form at 07:25 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q06",
+    "case_id": "CASE003",
+    "category": "multi_document",
+    "question": "What is the unit mass for the registered L6 product?",
+    "expected_answer": "45 grams via P8",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D03",
+      "CASE003-D06"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "L6,product_code,P8"
+      },
+      {
+        "document_id": "CASE003-D06",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "P8,unit_mass_grams,45"
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q07",
+    "case_id": "CASE003",
+    "category": "multi_document",
+    "question": "How far below the corrected dispatch expectation was the L7 chat tally?",
+    "expected_answer": "2 crates (94 - 92)",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D05",
+      "CASE003-D09"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D09",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "Correction: I withdraw 95. We expected 94 crates on L7."
+      },
+      {
+        "document_id": "CASE003-D05",
+        "location": {
+          "line": 6
+        },
+        "excerpt": "Rilo: We counted 92 crates on L7 in the final tally."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q08",
+    "case_id": "CASE003",
+    "category": "multi_document",
+    "question": "Which locker contains the envelope identified by the marshal?",
+    "expected_answer": "Locker 3",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D02",
+      "CASE003-D08"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D02",
+        "location": {
+          "line": 9
+        },
+        "excerpt": "I stored the original photo in envelope E2."
+      },
+      {
+        "document_id": "CASE003-D08",
+        "location": {
+          "page": 1,
+          "line": 9
+        },
+        "excerpt": "Envelope E2 is in locker 3."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q09",
+    "case_id": "CASE003",
+    "category": "multi_document",
+    "question": "Using the chat expectation and register final count, what is the L6 shortfall?",
+    "expected_answer": "4 crates (100 - 96)",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D03",
+      "CASE003-D05"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D05",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "Sena: L6 was due to bring a hundred crates."
+      },
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "L6,final_crates,96"
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q10",
+    "case_id": "CASE003",
+    "category": "contradiction",
+    "question": "Which order is disputed for the seal and photo?",
+    "expected_answer": "The controller puts seal removal first and the marshal puts the photo first.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D01",
+      "CASE003-D02"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D01",
+        "location": {
+          "page": 1,
+          "line": 9
+        },
+        "excerpt": "The L6 seal was removed before the photo was taken."
+      },
+      {
+        "document_id": "CASE003-D02",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "We took the photo before removing the L6 seal."
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE003-P05"
+    ]
+  },
+  {
+    "question_id": "CASE003-Q11",
+    "case_id": "CASE003",
+    "category": "contradiction",
+    "question": "How do the final L6 counts differ?",
+    "expected_answer": "The report gives 92 crates and the register 96, a difference of four.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D01",
+      "CASE003-D03"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D01",
+        "location": {
+          "page": 1,
+          "line": 6
+        },
+        "excerpt": "The final physical count for L6 was 92 crates."
+      },
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "L6,final_crates,96"
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE003-P02"
+    ]
+  },
+  {
+    "question_id": "CASE003-Q12",
+    "case_id": "CASE003",
+    "category": "contradiction",
+    "question": "Is the memo's product consistent with the registered code?",
+    "expected_answer": "No. P8 denotes Frost washers but the memo says only Dune clips.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D03",
+      "CASE003-D06",
+      "CASE003-D08",
+      "CASE003-D10"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D03",
+        "location": {
+          "row_id": "R3"
+        },
+        "excerpt": "L6,product_code,P8"
+      },
+      {
+        "document_id": "CASE003-D06",
+        "location": {
+          "row_id": "R1"
+        },
+        "excerpt": "P8,product,Frost washers"
+      },
+      {
+        "document_id": "CASE003-D10",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "Each load contains only the product indicated by its registered code."
+      },
+      {
+        "document_id": "CASE003-D08",
+        "location": {
+          "page": 1,
+          "line": 5
+        },
+        "excerpt": "L6 contained only Dune clips."
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE003-P09"
+    ]
+  },
+  {
+    "question_id": "CASE003-Q13",
+    "case_id": "CASE003",
+    "category": "contradiction",
+    "question": "Does the assigned bin support the Dry zone memo?",
+    "expected_answer": "No. H7 is in Chill and the assignment is unique.",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D07",
+      "CASE003-D08",
+      "CASE003-D10"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D07",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "L6 assigned to storage bin H7 at 06:36 UTC."
+      },
+      {
+        "document_id": "CASE003-D10",
+        "location": {
+          "line": 5
+        },
+        "excerpt": "Bin H7 was in the Chill zone all day."
+      },
+      {
+        "document_id": "CASE003-D10",
+        "location": {
+          "line": 7
+        },
+        "excerpt": "Each load is assigned one storage bin in one zone."
+      },
+      {
+        "document_id": "CASE003-D08",
+        "location": {
+          "page": 1,
+          "line": 7
+        },
+        "excerpt": "The assigned storage zone for L6 was Dry."
+      }
+    ],
+    "expected_contradiction_ids": [
+      "CASE003-P10"
+    ]
+  },
+  {
+    "question_id": "CASE003-Q14",
+    "case_id": "CASE003",
+    "category": "timeline",
+    "question": "How long after L6 inspection ended did the move to storage occur?",
+    "expected_answer": "8 minutes",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D04",
+      "CASE003-D07"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D04",
+        "location": {
+          "json_path": "$.events[1].message"
+        },
+        "excerpt": "L6 inspection ended at 06:32 UTC."
+      },
+      {
+        "document_id": "CASE003-D07",
+        "location": {
+          "json_path": "$.events[2].message"
+        },
+        "excerpt": "L6 moved to storage at 06:40 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q15",
+    "case_id": "CASE003",
+    "category": "timeline",
+    "question": "How long did L7 take from arrival to inspection completion?",
+    "expected_answer": "25 minutes",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D04"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D04",
+        "location": {
+          "json_path": "$.events[2].message"
+        },
+        "excerpt": "L7 arrived at 06:45 UTC."
+      },
+      {
+        "document_id": "CASE003-D04",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "L7 inspection ended at 07:10 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q16",
+    "case_id": "CASE003",
+    "category": "timeline",
+    "question": "How long after L7 inspection did Rilo submit the form?",
+    "expected_answer": "15 minutes",
+    "should_abstain": false,
+    "supporting_document_ids": [
+      "CASE003-D04",
+      "CASE003-D05"
+    ],
+    "citations": [
+      {
+        "document_id": "CASE003-D04",
+        "location": {
+          "json_path": "$.events[3].message"
+        },
+        "excerpt": "L7 inspection ended at 07:10 UTC."
+      },
+      {
+        "document_id": "CASE003-D05",
+        "location": {
+          "line": 8
+        },
+        "excerpt": "Rilo: I submitted the variance form at 07:25 UTC."
+      }
+    ],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q17",
+    "case_id": "CASE003",
+    "category": "unanswerable",
+    "question": "Which carrier delivered L6?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q18",
+    "case_id": "CASE003",
+    "category": "unanswerable",
+    "question": "What was the truck registration for L7?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q19",
+    "case_id": "CASE003",
+    "category": "unanswerable",
+    "question": "What was the replacement cost of the cracked lid?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  },
+  {
+    "question_id": "CASE003-Q20",
+    "case_id": "CASE003",
+    "category": "unanswerable",
+    "question": "Who approved the final stock adjustment?",
+    "expected_answer": null,
+    "should_abstain": true,
+    "supporting_document_ids": [],
+    "citations": [],
+    "expected_contradiction_ids": []
+  }
+]

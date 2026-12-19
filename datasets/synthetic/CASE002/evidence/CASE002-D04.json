@@ -1,0 +1,26 @@
+{
+  "header": [
+    "SYNTHETIC HACKATHON DEMO - FICTIONAL",
+    "Session log",
+    "Mistraloom Archive / Session controller",
+    "CASE002 | 2026-04-07 | Times UTC unless offset shown"
+  ],
+  "events": [
+    {
+      "utc": "2026-04-07T08:11:00Z",
+      "message": "S7 began at 08:11 UTC."
+    },
+    {
+      "utc": "2026-04-07T08:29:00Z",
+      "message": "S7 ended at 08:29 UTC."
+    },
+    {
+      "utc": "2026-04-07T08:35:00Z",
+      "message": "S8 began at 08:35 UTC."
+    },
+    {
+      "utc": "2026-04-07T08:50:00Z",
+      "message": "S8 ended at 08:50 UTC."
+    }
+  ]
+}

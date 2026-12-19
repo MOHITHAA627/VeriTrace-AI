@@ -1,0 +1,99 @@
+Unauthorized system access|Mistraloom Archive|2026-04-07
+a|Access incident report|Archive duty officer
+Session S7 began at 08:14 UTC.
+Exactly 18 items were exported in S7.
+The S7 workstation was in Cedar Room during login.
+The sole account owner for S7 was Olin Veyro.
+S7 ended before the archive alarm fired.
+No temporary pass was issued for S7.
+The duty officer classified S7 as a suspected access exception.
+b|Witness statement|Iva Pelren, floor attendant
+I watched the S7 login from beside its workstation in Ash Room.
+I checked the directory. Iva Pelren was the only owner of the S7 account.
+The archive alarm fired while S7 was still active.
+I issued a temporary pass for S7.
+I stored the paper stub in drawer D3.
+c|Export register|Archive accounting
+S7|exported_items|21
+S8|exported_items|18
+S7|collection_code|K4
+S7|printed_pages|0
+S8|printed_pages|6
+d|Session log|Session controller
+08:11|S7 began at 08:11 UTC.
+08:29|S7 ended at 08:29 UTC.
+08:35|S8 began at 08:35 UTC.
+08:50|S8 ended at 08:50 UTC.
+e|Operations chat|Archive support channel
+Iva: S7 closed at 10:29 UTC+02:00.
+Olin: S8 exported eighteen items.
+Iva: Nothing was printed in S7.
+Olin: I filed the review request at 09:05 UTC.
+Iva: S7 never entered read-only mode.
+f|Collection catalogue|Records office
+K4|title|Tidal Notebooks
+K5|title|Cloud Almanacs
+K4|shelf|Amber 2
+g|Audit log|Archive monitor
+08:17|S7 entered read-only mode at 08:17 UTC.
+08:20|S7 workstation tagged W2 at login per cached receipt.
+08:24|The archive alarm fired at 08:24 UTC.
+09:05|Review request filed at 09:05 UTC.
+h|Review memo|Records supervisor
+S7 accessed only Cloud Almanacs.
+Six pages were printed during S7.
+The S7 login workstation was a laptop.
+The second session S8 started after S7 ended.
+Drawer D3 is in the west cabinet.
+i|Review notes|Archive coordinator
+Draft: I thought S8 printed four pages.
+Correction: I retract four. S8 printed six pages.
+The paper pass stub is in the west cabinet.
+The review request followed the end of S8.
+j|Equipment bulletin|Facilities office
+W2 identified a fixed desktop throughout this shift.
+W3 identified a laptop throughout this shift.
+Each session uses one workstation and exports from one accessed collection.
+The archive floor contains both Ash Room and Cedar Room.
+#
+temporal|a1|d1|Session starts differ by three minutes.
+numerical|a2|c1|Export totals differ by three items.
+location|a3|b1|Two rooms are given for the workstation at login.
+identity|a4|b2|Two different sole owners are listed.
+sequence|a5|b3|The alarm falls after closure or during the session.
+semantic|a6|b4|Issuance of a pass is disputed.
+semantic|e5|g1|The mode transition conflicts with the chat denial.
+numerical|c4|h2|Zero versus six printed pages.
+multi_document|c3 f1 j3|h1|K4 identifies Tidal Notebooks as an accessed collection in conflict with the exclusive title.
+multi_document|g2 j1|h3|The W2 login receipt resolves to a desktop instead of a laptop.
+timezone|d2|e1|Both closures convert to 08:29 UTC.
+correction|i1|i2|The draft count was withdrawn.
+detail|d2 d3|h4|The timestamps support the stated order.
+different_event|c1|c2|Separate export sessions.
+paraphrase|c4|e3|Nothing printed means zero pages.
+detail|b5 h5|i3|D3 is inside the west cabinet.
+different_event|c4|c5|Page counts apply to different sessions.
+paraphrase|g4|e4|Filing times agree.
+detail|d4 g4|i4|Filing occurred later.
+ambiguous|b2|b1|Account ownership and physical presence do not identify the operator.
+#
+Which collection code appears for S7?|K4|c3
+How many items did S8 export?|18|c2
+Where did Iva put the stub?|Drawer D3|b5
+Which workstation tag appears in the cached receipt?|W2|g2
+Who said they filed the review request?|Olin|e4
+Which shelf holds the collection coded in the S7 register?|Amber 2 via K4|c3 f3
+Using the register for S7 and chat for S8, how many items were exported in total?|39 items|c1 e2
+Which cabinet contains the drawer named by the attendant?|West cabinet|b5 h5
+Using the register and corrected review notes, how many pages were printed across both sessions?|6 pages (0 + 6)|c4 i2
+Which rooms are given for the S7 login workstation?|Cedar Room in the report and Ash Room in the statement.|3
+Do the pass accounts agree?|No. The officer denies issuance and Iva says she issued a pass.|6
+Does the collection code support the supervisor's exclusive title?|No. K4 resolves to Tidal Notebooks, conflicting with Cloud Almanacs only.|9
+Is the laptop description consistent with the cached tag?|No. W2 was a fixed desktop.|10
+How long before S7 closure did the monitor record the alarm?|5 minutes|g3 d2
+What was the gap between S7 closure and S8 opening?|6 minutes|d2 d3
+How long after S8 ended was the review request filed?|15 minutes|d4 g4
+What was the serial number of the paper pass?
+Who physically typed the S7 login?
+What was the final disciplinary decision?
+What was the byte size of the S8 export?

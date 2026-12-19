@@ -1,0 +1,98 @@
+Inventory discrepancies|Brindlewake Parts Depot|2026-05-18
+a|Stock incident report|Depot controller
+Load L6 arrived at 06:10 UTC.
+The final physical count for L6 was 92 crates.
+L6 was unloaded entirely at Bay Red.
+The only receiving clerk for L6 was Rilo Fanet.
+The L6 seal was removed before the photo was taken.
+No damage was observed during the L6 inspection.
+b|Witness statement|Sena Lorvi, dock marshal
+I saw all of L6 unloaded at Bay Blue.
+Sena Lorvi was the sole receiving clerk for L6.
+We took the photo before removing the L6 seal.
+I observed a cracked lid during the L6 inspection.
+I stored the original photo in envelope E2.
+c|Count register|Stock control
+L6|final_crates|96
+L7|final_crates|92
+L6|product_code|P8
+L6|expected_crates|100
+L7|expected_crates|94
+d|Gate log|Yard clock
+06:14|L6 arrived at 06:14 UTC.
+06:32|L6 inspection ended at 06:32 UTC.
+06:45|L7 arrived at 06:45 UTC.
+07:10|L7 inspection ended at 07:10 UTC.
+e|Dock chat|Inbound channel
+Sena: L6 inspection ended at 12:02 UTC+05:30.
+Rilo: We counted 92 crates on L7 in the final tally.
+Sena: L6 was due to bring a hundred crates.
+Rilo: I submitted the variance form at 07:25 UTC.
+Sena: No recount was requested for L6.
+f|Product catalogue|Stores office
+P8|product|Frost washers
+P9|product|Dune clips
+P8|unit_mass_grams|45
+g|Handling log|Dock scanner
+06:29|Recount requested for L6 at 06:29 UTC.
+06:36|L6 assigned to storage bin H7 at 06:36 UTC.
+06:40|L6 moved to storage at 06:40 UTC.
+07:25|Variance form submitted at 07:25 UTC.
+h|Variance memo|Stock analyst
+L6 contained only Dune clips.
+The planned L6 quantity was 98 crates.
+The assigned storage zone for L6 was Dry.
+Both inspections finished before the form was submitted.
+Envelope E2 is in locker 3.
+i|Dispatch notes|Shift planner
+Draft: I recalled 95 crates due on L7.
+Correction: I withdraw 95. We expected 94 crates on L7.
+The original photo is kept in locker 3.
+We moved L6 to storage after inspection.
+j|Warehouse bulletin|Depot facilities
+Bin H7 was in the Chill zone all day.
+Bin H8 was in the Dry zone all day.
+Each load is assigned one storage bin in one zone.
+Each load contains only the product indicated by its registered code.
+#
+temporal|a1|d1|Arrival times differ by four minutes.
+numerical|a2|c1|The final counts differ by four crates.
+location|a3|b1|Exclusive unloading bays differ.
+identity|a4|b2|The sole receiving clerks differ.
+sequence|a5|b3|The seal and photo order is reversed.
+semantic|a6|b4|A cracked lid is observed damage.
+semantic|e5|g1|The scanner records a request denied by chat.
+numerical|c4|h2|Expected quantities differ by two crates.
+multi_document|c3 f1 j4|h1|P8 resolves to Frost washers, incompatible with Dune clips only.
+multi_document|g2 j1 j3|h3|H7 uniquely places the assignment in Chill instead of Dry.
+timezone|d2|e1|The local and UTC end times coincide.
+correction|i1|i2|The planner retracted the estimate.
+detail|d2 g3|i4|The move follows inspection.
+different_event|c1|c2|Different loads have different counts.
+paraphrase|c4|e3|A hundred matches 100 expected crates.
+detail|b5 h5|i3|The envelope is inside the locker.
+different_event|c4|c5|Plans relate to different loads.
+paraphrase|g4|e4|The same filing time is stated.
+detail|d2 d4 g4|h4|Both end times precede filing.
+ambiguous|a4|b5|Handling a photo does not establish receiving responsibility.
+#
+What was the L6 product code in the register?|P8|c3
+What was the final L7 tally?|92 crates|c2
+Which envelope held the photo?|E2|b5
+Which bin was assigned to L6?|H7|g2
+Who reported submitting the variance form in chat?|Rilo|e4
+What is the unit mass for the registered L6 product?|45 grams via P8|c3 f3
+How far below the corrected dispatch expectation was the L7 chat tally?|2 crates (94 - 92)|i2 e2
+Which locker contains the envelope identified by the marshal?|Locker 3|b5 h5
+Using the chat expectation and register final count, what is the L6 shortfall?|4 crates (100 - 96)|e3 c1
+Which order is disputed for the seal and photo?|The controller puts seal removal first and the marshal puts the photo first.|5
+How do the final L6 counts differ?|The report gives 92 crates and the register 96, a difference of four.|2
+Is the memo's product consistent with the registered code?|No. P8 denotes Frost washers but the memo says only Dune clips.|9
+Does the assigned bin support the Dry zone memo?|No. H7 is in Chill and the assignment is unique.|10
+How long after L6 inspection ended did the move to storage occur?|8 minutes|d2 g3
+How long did L7 take from arrival to inspection completion?|25 minutes|d3 d4
+How long after L7 inspection did Rilo submit the form?|15 minutes|d4 e4
+Which carrier delivered L6?
+What was the truck registration for L7?
+What was the replacement cost of the cracked lid?
+Who approved the final stock adjustment?

@@ -1,0 +1,9 @@
+SYNTHETIC HACKATHON DEMO - FICTIONAL
+Operations chat
+Mistraloom Archive / Archive support channel
+CASE002 | 2026-04-07 | Times UTC unless offset shown
+Iva: S7 closed at 10:29 UTC+02:00.
+Olin: S8 exported eighteen items.
+Iva: Nothing was printed in S7.
+Olin: I filed the review request at 09:05 UTC.
+Iva: S7 never entered read-only mode.

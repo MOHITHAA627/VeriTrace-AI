@@ -1,0 +1,26 @@
+{
+  "header": [
+    "SYNTHETIC HACKATHON DEMO - FICTIONAL",
+    "Payment event log",
+    "Lumenreef Paper Guild / Clearing gateway",
+    "CASE001 | 2026-03-12 | Times UTC unless offset shown"
+  ],
+  "events": [
+    {
+      "utc": "2026-03-12T10:08:00Z",
+      "message": "TX41 released at 10:08 UTC."
+    },
+    {
+      "utc": "2026-03-12T10:12:00Z",
+      "message": "TX41 settlement completed at 10:12 UTC."
+    },
+    {
+      "utc": "2026-03-12T10:25:00Z",
+      "message": "TX42 settlement completed at 10:25 UTC."
+    },
+    {
+      "utc": "2026-03-12T10:31:00Z",
+      "message": "Daily reconciliation opened at 10:31 UTC."
+    }
+  ]
+}

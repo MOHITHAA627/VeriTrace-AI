@@ -1,0 +1,6 @@
+row_id,subject,field,value,notice,context
+R1,TX41,settled_LCR,8750,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE001 | 2026-03-12 | Times UTC unless offset shown
+R2,TX42,settled_LCR,8400,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE001 | 2026-03-12 | Times UTC unless offset shown
+R3,TX41,beneficiary_alias,B17,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE001 | 2026-03-12 | Times UTC unless offset shown
+R4,TX41,fee_LCR,35,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE001 | 2026-03-12 | Times UTC unless offset shown
+R5,TX42,fee_LCR,22,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE001 | 2026-03-12 | Times UTC unless offset shown

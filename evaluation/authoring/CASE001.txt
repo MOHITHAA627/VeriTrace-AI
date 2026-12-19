@@ -1,0 +1,98 @@
+Suspicious financial transactions|Lumenreef Paper Guild|2026-03-12
+a|Treasury incident report|Risk desk
+Transfer TX41 was released at 10:05 UTC.
+TX41 settled for exactly 8400 LCR.
+The release terminal for TX41 was in North Hall.
+The sole reviewer of TX41 was Nera Vossel.
+The TX41 hold was lifted before the callback began.
+No signed waiver was received for TX41.
+b|Witness statement|Nera Vossel, settlement clerk
+I saw the TX41 release terminal in South Hall during release.
+I recorded Pavo Ternil as the only reviewer of TX41.
+The callback started before we lifted the TX41 hold.
+I personally received a signed waiver for TX41.
+I placed the callback from desk 6.
+c|Settlement register|Ledger export
+TX41|settled_LCR|8750
+TX42|settled_LCR|8400
+TX41|beneficiary_alias|B17
+TX41|fee_LCR|35
+TX42|fee_LCR|22
+d|Payment event log|Clearing gateway
+10:08|TX41 released at 10:08 UTC.
+10:12|TX41 settlement completed at 10:12 UTC.
+10:25|TX42 settlement completed at 10:25 UTC.
+10:31|Daily reconciliation opened at 10:31 UTC.
+e|Desk chat|Treasury channel
+Pavo: TX41 finished settling at 15:42 UTC+05:30.
+Nera: The follow-up payment TX42 cleared for 8400 LCR.
+Pavo: The fee for TX41 was 35 LCR.
+Nera: I called from the treasury floor.
+Pavo: Only one invoice was attached to TX41 at submission.
+f|Beneficiary register|Counterparty desk
+B17|legal_payee|Coralquill Mill
+B18|legal_payee|Sedgehalo Press
+B17|region|East Basin
+g|Submission log|Intake service
+09:20|TX41 submitted at 09:20 UTC with three invoices.
+09:27|TX42 submitted at 09:27 UTC with one invoice.
+09:40|TX41 assigned to queue Q9.
+09:42|TX41 risk flag set at 09:42 UTC.
+h|Reconciliation memo|Audit office
+The legal payee of TX41 was Sedgehalo Press.
+TX41 was never flagged for risk.
+TX41 went to the domestic queue.
+The reconciliation session started at 10:31 UTC.
+Desk 6 is on the treasury floor.
+i|Shift notes|Treasury supervisor
+Draft: I estimated the TX42 fee at 25 LCR.
+Correction: I withdraw that estimate. The TX42 fee was 22 LCR.
+We opened reconciliation after both settlements.
+TX41 was submitted with multiple invoices.
+j|Routing bulletin|Payments operations
+Q9 was exclusively the international queue all day.
+Q8 was exclusively the domestic queue all day.
+A payment can enter only one queue on its submission date.
+The clearing currency code is LCR.
+#
+temporal|a1|d1|Release times differ by three minutes.
+numerical|a2|c1|Settlement amounts differ by 350 LCR.
+location|a3|b1|The same terminal is placed in two halls at release.
+identity|a4|b2|Two different sole reviewers are named.
+sequence|a5|b3|The callback and hold removal are reversed.
+semantic|a6|b4|Receipt of a signed waiver is denied and affirmed.
+numerical|e5|g1|One versus three invoices at submission.
+semantic|h2|g4|The logged flag conflicts with the denial.
+multi_document|c3 f1|h1|Resolving B17 gives Coralquill Mill instead of Sedgehalo Press.
+multi_document|g3 j1 j3|h3|The exclusive Q9 assignment rules out domestic routing.
+timezone|d2|e1|15:42 minus five and a half hours is 10:12 UTC.
+correction|i1|i2|The estimate was explicitly withdrawn.
+detail|g1|i4|Three is multiple.
+different_event|c1|c2|Distinct transfers may settle for different amounts.
+paraphrase|d4|h4|Opening and starting refer to the same session.
+detail|b5 h5|e4|The desk is within the stated floor.
+different_event|g1|g2|Invoice counts refer to different transfers.
+paraphrase|c2|e2|The chat restates the ledger amount.
+detail|d2 d3 d4|i3|Both settlements precede reconciliation.
+ambiguous|a4|b4|Receipt of a waiver does not establish who reviewed the transfer.
+#
+Which alias does the ledger list for TX41?|B17|c3
+What fee does the ledger show for TX41?|35 LCR|c4
+Which desk did Nera use for the callback?|Desk 6|b5
+Where is B17 registered by region?|East Basin|f3
+When was TX42 submitted?|09:27 UTC|g2
+Which region corresponds to the ledger alias for TX41?|East Basin via B17|c3 f3
+What is the combined fee using the chat for TX41 and the corrected notes for TX42?|57 LCR (35 + 22)|e3 i2
+How much higher is the TX41 register amount than the TX42 amount quoted in chat?|350 LCR|c1 e2
+Which floor houses the callback desk identified by Nera?|Treasury floor|b5 h5
+How do the recorded release times for TX41 differ?|Risk reports 10:05 UTC and the gateway 10:08 UTC.|1
+Which names are given for the sole reviewer?|Nera Vossel and Pavo Ternil.|4
+Does the memo payee match the resolved ledger alias?|No. B17 maps to Coralquill Mill but the memo names Sedgehalo Press.|9
+Is the memo's domestic routing consistent with the assignment?|No. Q9 is international and only one queue is possible.|10
+How long after TX41 submission was its risk flag set?|22 minutes|g1 g4
+Which transfer settled first and by how long?|TX41 by 13 minutes|d2 d3
+How long after TX42 settlement did reconciliation open?|6 minutes|d3 h4
+What was the callback recipient's phone number?
+Which bank issued the beneficiary account?
+What was the closing balance of the sending account?
+What motive did the reviewer have?

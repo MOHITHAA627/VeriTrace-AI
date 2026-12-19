@@ -1,0 +1,88 @@
+{
+  "case_id": "CASE002",
+  "title": "Unauthorized system access",
+  "organization": "Mistraloom Archive",
+  "notice": "SYNTHETIC HACKATHON DEMO - FICTIONAL",
+  "documents": [
+    {
+      "document_id": "CASE002-D01",
+      "case_id": "CASE002",
+      "document_type": "Access incident report",
+      "source_description": "Archive duty officer",
+      "creation_date": "2026-04-07",
+      "relative_path": "datasets/synthetic/CASE002/evidence/CASE002-D01.pdf"
+    },
+    {
+      "document_id": "CASE002-D02",
+      "case_id": "CASE002",
+      "document_type": "Witness statement",
+      "source_description": "Iva Pelren, floor attendant",
+      "creation_date": "2026-04-07",
+      "relative_path": "datasets/synthetic/CASE002/evidence/CASE002-D02.txt"
+    },
+    {
+      "document_id": "CASE002-D03",
+      "case_id": "CASE002",
+      "document_type": "Export register",
+      "source_description": "Archive accounting",
+      "creation_date": "2026-04-07",
+      "relative_path": "datasets/synthetic/CASE002/evidence/CASE002-D03.csv"
+    },
+    {
+      "document_id": "CASE002-D04",
+      "case_id": "CASE002",
+      "document_type": "Session log",
+      "source_description": "Session controller",
+      "creation_date": "2026-04-07",
+      "relative_path": "datasets/synthetic/CASE002/evidence/CASE002-D04.json"
+    },
+    {
+      "document_id": "CASE002-D05",
+      "case_id": "CASE002",
+      "document_type": "Operations chat",
+      "source_description": "Archive support channel",
+      "creation_date": "2026-04-07",
+      "relative_path": "datasets/synthetic/CASE002/evidence/CASE002-D05.txt"
+    },
+    {
+      "document_id": "CASE002-D06",
+      "case_id": "CASE002",
+      "document_type": "Collection catalogue",
+      "source_description": "Records office",
+      "creation_date": "2026-04-07",
+      "relative_path": "datasets/synthetic/CASE002/evidence/CASE002-D06.csv"
+    },
+    {
+      "document_id": "CASE002-D07",
+      "case_id": "CASE002",
+      "document_type": "Audit log",
+      "source_description": "Archive monitor",
+      "creation_date": "2026-04-07",
+      "relative_path": "datasets/synthetic/CASE002/evidence/CASE002-D07.json"
+    },
+    {
+      "document_id": "CASE002-D08",
+      "case_id": "CASE002",
+      "document_type": "Review memo",
+      "source_description": "Records supervisor",
+      "creation_date": "2026-04-07",
+      "relative_path": "datasets/synthetic/CASE002/evidence/CASE002-D08.pdf"
+    },
+    {
+      "document_id": "CASE002-D09",
+      "case_id": "CASE002",
+      "document_type": "Review notes",
+      "source_description": "Archive coordinator",
+      "creation_date": "2026-04-07",
+      "relative_path": "datasets/synthetic/CASE002/evidence/CASE002-D09.txt"
+    },
+    {
+      "document_id": "CASE002-D10",
+      "case_id": "CASE002",
+      "document_type": "Equipment bulletin",
+      "source_description": "Facilities office",
+      "creation_date": "2026-04-07",
+      "relative_path": "datasets/synthetic/CASE002/evidence/CASE002-D10.txt"
+    }
+  ]
+}

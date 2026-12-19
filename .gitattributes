@@ -1,0 +1,4 @@
+datasets/synthetic/**/*.pdf binary
+datasets/synthetic/**/*.csv -text
+datasets/synthetic/**/*.txt text eol=lf
+datasets/synthetic/**/*.json text eol=lf

@@ -1,0 +1,9 @@
+SYNTHETIC HACKATHON DEMO - FICTIONAL
+Dock chat
+Brindlewake Parts Depot / Inbound channel
+CASE003 | 2026-05-18 | Times UTC unless offset shown
+Sena: L6 inspection ended at 12:02 UTC+05:30.
+Rilo: We counted 92 crates on L7 in the final tally.
+Sena: L6 was due to bring a hundred crates.
+Rilo: I submitted the variance form at 07:25 UTC.
+Sena: No recount was requested for L6.

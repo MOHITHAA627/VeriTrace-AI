@@ -1,0 +1,4 @@
+row_id,subject,field,value,notice,context
+R1,B17,legal_payee,Coralquill Mill,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE001 | 2026-03-12 | Times UTC unless offset shown
+R2,B18,legal_payee,Sedgehalo Press,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE001 | 2026-03-12 | Times UTC unless offset shown
+R3,B17,region,East Basin,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE001 | 2026-03-12 | Times UTC unless offset shown

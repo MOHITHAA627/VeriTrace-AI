@@ -1,0 +1,88 @@
+{
+  "case_id": "CASE003",
+  "title": "Inventory discrepancies",
+  "organization": "Brindlewake Parts Depot",
+  "notice": "SYNTHETIC HACKATHON DEMO - FICTIONAL",
+  "documents": [
+    {
+      "document_id": "CASE003-D01",
+      "case_id": "CASE003",
+      "document_type": "Stock incident report",
+      "source_description": "Depot controller",
+      "creation_date": "2026-05-18",
+      "relative_path": "datasets/synthetic/CASE003/evidence/CASE003-D01.pdf"
+    },
+    {
+      "document_id": "CASE003-D02",
+      "case_id": "CASE003",
+      "document_type": "Witness statement",
+      "source_description": "Sena Lorvi, dock marshal",
+      "creation_date": "2026-05-18",
+      "relative_path": "datasets/synthetic/CASE003/evidence/CASE003-D02.txt"
+    },
+    {
+      "document_id": "CASE003-D03",
+      "case_id": "CASE003",
+      "document_type": "Count register",
+      "source_description": "Stock control",
+      "creation_date": "2026-05-18",
+      "relative_path": "datasets/synthetic/CASE003/evidence/CASE003-D03.csv"
+    },
+    {
+      "document_id": "CASE003-D04",
+      "case_id": "CASE003",
+      "document_type": "Gate log",
+      "source_description": "Yard clock",
+      "creation_date": "2026-05-18",
+      "relative_path": "datasets/synthetic/CASE003/evidence/CASE003-D04.json"
+    },
+    {
+      "document_id": "CASE003-D05",
+      "case_id": "CASE003",
+      "document_type": "Dock chat",
+      "source_description": "Inbound channel",
+      "creation_date": "2026-05-18",
+      "relative_path": "datasets/synthetic/CASE003/evidence/CASE003-D05.txt"
+    },
+    {
+      "document_id": "CASE003-D06",
+      "case_id": "CASE003",
+      "document_type": "Product catalogue",
+      "source_description": "Stores office",
+      "creation_date": "2026-05-18",
+      "relative_path": "datasets/synthetic/CASE003/evidence/CASE003-D06.csv"
+    },
+    {
+      "document_id": "CASE003-D07",
+      "case_id": "CASE003",
+      "document_type": "Handling log",
+      "source_description": "Dock scanner",
+      "creation_date": "2026-05-18",
+      "relative_path": "datasets/synthetic/CASE003/evidence/CASE003-D07.json"
+    },
+    {
+      "document_id": "CASE003-D08",
+      "case_id": "CASE003",
+      "document_type": "Variance memo",
+      "source_description": "Stock analyst",
+      "creation_date": "2026-05-18",
+      "relative_path": "datasets/synthetic/CASE003/evidence/CASE003-D08.pdf"
+    },
+    {
+      "document_id": "CASE003-D09",
+      "case_id": "CASE003",
+      "document_type": "Dispatch notes",
+      "source_description": "Shift planner",
+      "creation_date": "2026-05-18",
+      "relative_path": "datasets/synthetic/CASE003/evidence/CASE003-D09.txt"
+    },
+    {
+      "document_id": "CASE003-D10",
+      "case_id": "CASE003",
+      "document_type": "Warehouse bulletin",
+      "source_description": "Depot facilities",
+      "creation_date": "2026-05-18",
+      "relative_path": "datasets/synthetic/CASE003/evidence/CASE003-D10.txt"
+    }
+  ]
+}

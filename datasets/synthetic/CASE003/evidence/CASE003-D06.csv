@@ -1,0 +1,4 @@
+row_id,subject,field,value,notice,context
+R1,P8,product,Frost washers,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE003 | 2026-05-18 | Times UTC unless offset shown
+R2,P9,product,Dune clips,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE003 | 2026-05-18 | Times UTC unless offset shown
+R3,P8,unit_mass_grams,45,SYNTHETIC HACKATHON DEMO - FICTIONAL,CASE003 | 2026-05-18 | Times UTC unless offset shown

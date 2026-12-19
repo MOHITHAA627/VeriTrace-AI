@@ -1,0 +1,26 @@
+{
+  "header": [
+    "SYNTHETIC HACKATHON DEMO - FICTIONAL",
+    "Gate log",
+    "Brindlewake Parts Depot / Yard clock",
+    "CASE003 | 2026-05-18 | Times UTC unless offset shown"
+  ],
+  "events": [
+    {
+      "utc": "2026-05-18T06:14:00Z",
+      "message": "L6 arrived at 06:14 UTC."
+    },
+    {
+      "utc": "2026-05-18T06:32:00Z",
+      "message": "L6 inspection ended at 06:32 UTC."
+    },
+    {
+      "utc": "2026-05-18T06:45:00Z",
+      "message": "L7 arrived at 06:45 UTC."
+    },
+    {
+      "utc": "2026-05-18T07:10:00Z",
+      "message": "L7 inspection ended at 07:10 UTC."
+    }
+  ]
+}

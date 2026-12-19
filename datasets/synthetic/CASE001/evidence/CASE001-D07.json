@@ -1,0 +1,26 @@
+{
+  "header": [
+    "SYNTHETIC HACKATHON DEMO - FICTIONAL",
+    "Submission log",
+    "Lumenreef Paper Guild / Intake service",
+    "CASE001 | 2026-03-12 | Times UTC unless offset shown"
+  ],
+  "events": [
+    {
+      "utc": "2026-03-12T09:20:00Z",
+      "message": "TX41 submitted at 09:20 UTC with three invoices."
+    },
+    {
+      "utc": "2026-03-12T09:27:00Z",
+      "message": "TX42 submitted at 09:27 UTC with one invoice."
+    },
+    {
+      "utc": "2026-03-12T09:40:00Z",
+      "message": "TX41 assigned to queue Q9."
+    },
+    {
+      "utc": "2026-03-12T09:42:00Z",
+      "message": "TX41 risk flag set at 09:42 UTC."
+    }
+  ]
+}

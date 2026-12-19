@@ -1,0 +1,88 @@
+{
+  "case_id": "CASE001",
+  "title": "Suspicious financial transactions",
+  "organization": "Lumenreef Paper Guild",
+  "notice": "SYNTHETIC HACKATHON DEMO - FICTIONAL",
+  "documents": [
+    {
+      "document_id": "CASE001-D01",
+      "case_id": "CASE001",
+      "document_type": "Treasury incident report",
+      "source_description": "Risk desk",
+      "creation_date": "2026-03-12",
+      "relative_path": "datasets/synthetic/CASE001/evidence/CASE001-D01.pdf"
+    },
+    {
+      "document_id": "CASE001-D02",
+      "case_id": "CASE001",
+      "document_type": "Witness statement",
+      "source_description": "Nera Vossel, settlement clerk",
+      "creation_date": "2026-03-12",
+      "relative_path": "datasets/synthetic/CASE001/evidence/CASE001-D02.txt"
+    },
+    {
+      "document_id": "CASE001-D03",
+      "case_id": "CASE001",
+      "document_type": "Settlement register",
+      "source_description": "Ledger export",
+      "creation_date": "2026-03-12",
+      "relative_path": "datasets/synthetic/CASE001/evidence/CASE001-D03.csv"
+    },
+    {
+      "document_id": "CASE001-D04",
+      "case_id": "CASE001",
+      "document_type": "Payment event log",
+      "source_description": "Clearing gateway",
+      "creation_date": "2026-03-12",
+      "relative_path": "datasets/synthetic/CASE001/evidence/CASE001-D04.json"
+    },
+    {
+      "document_id": "CASE001-D05",
+      "case_id": "CASE001",
+      "document_type": "Desk chat",
+      "source_description": "Treasury channel",
+      "creation_date": "2026-03-12",
+      "relative_path": "datasets/synthetic/CASE001/evidence/CASE001-D05.txt"
+    },
+    {
+      "document_id": "CASE001-D06",
+      "case_id": "CASE001",
+      "document_type": "Beneficiary register",
+      "source_description": "Counterparty desk",
+      "creation_date": "2026-03-12",
+      "relative_path": "datasets/synthetic/CASE001/evidence/CASE001-D06.csv"
+    },
+    {
+      "document_id": "CASE001-D07",
+      "case_id": "CASE001",
+      "document_type": "Submission log",
+      "source_description": "Intake service",
+      "creation_date": "2026-03-12",
+      "relative_path": "datasets/synthetic/CASE001/evidence/CASE001-D07.json"
+    },
+    {
+      "document_id": "CASE001-D08",
+      "case_id": "CASE001",
+      "document_type": "Reconciliation memo",
+      "source_description": "Audit office",
+      "creation_date": "2026-03-12",
+      "relative_path": "datasets/synthetic/CASE001/evidence/CASE001-D08.pdf"
+    },
+    {
+      "document_id": "CASE001-D09",
+      "case_id": "CASE001",
+      "document_type": "Shift notes",
+      "source_description": "Treasury supervisor",
+      "creation_date": "2026-03-12",
+      "relative_path": "datasets/synthetic/CASE001/evidence/CASE001-D09.txt"
+    },
+    {
+      "document_id": "CASE001-D10",
+      "case_id": "CASE001",
+      "document_type": "Routing bulletin",
+      "source_description": "Payments operations",
+      "creation_date": "2026-03-12",
+      "relative_path": "datasets/synthetic/CASE001/evidence/CASE001-D10.txt"
+    }
+  ]
+}

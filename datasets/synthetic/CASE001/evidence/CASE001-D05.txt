@@ -1,0 +1,9 @@
+SYNTHETIC HACKATHON DEMO - FICTIONAL
+Desk chat
+Lumenreef Paper Guild / Treasury channel
+CASE001 | 2026-03-12 | Times UTC unless offset shown
+Pavo: TX41 finished settling at 15:42 UTC+05:30.
+Nera: The follow-up payment TX42 cleared for 8400 LCR.
+Pavo: The fee for TX41 was 35 LCR.
+Nera: I called from the treasury floor.
+Pavo: Only one invoice was attached to TX41 at submission.

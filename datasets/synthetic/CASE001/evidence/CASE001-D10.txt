@@ -1,0 +1,8 @@
+SYNTHETIC HACKATHON DEMO - FICTIONAL
+Routing bulletin
+Lumenreef Paper Guild / Payments operations
+CASE001 | 2026-03-12 | Times UTC unless offset shown
+Q9 was exclusively the international queue all day.
+Q8 was exclusively the domestic queue all day.
+A payment can enter only one queue on its submission date.
+The clearing currency code is LCR.
