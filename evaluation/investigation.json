@@ -1,0 +1,356 @@
+{
+  "cases": {
+    "CASE001": {
+      "stats": {
+        "case_id": "CASE001",
+        "version": "20b00b6166e03b6ef83b5dc726b1a1df23635789529807e4a33293f01cca55d4",
+        "events": 31,
+        "timed": 9,
+        "active_conflicts": 20,
+        "cached": true,
+        "changed_records": 0,
+        "nodes": 113,
+        "edges": 300,
+        "node_types": {
+          "Evidence Document": 10,
+          "Extracted Fact": 40,
+          "Transaction": 2,
+          "Identifier": 4,
+          "Location": 3,
+          "Organization": 2,
+          "Person": 2,
+          "Event": 31,
+          "Time": 9,
+          "Contradiction": 10
+        },
+        "edge_types": {
+          "supported_by": 93,
+          "related_to": 31,
+          "associated_with": 76,
+          "mentioned_in": 26,
+          "contradicted_by": 20,
+          "derived_from": 43,
+          "occurred_on": 9,
+          "occurred_at": 2
+        },
+        "components": [
+          113
+        ]
+      },
+      "counts": {
+        "timestamp_total": 9,
+        "timestamp_correct": 9,
+        "precision_correct": 8,
+        "precision_total": 8,
+        "recall_correct": 8,
+        "recall_total": 8,
+        "ordering_total": 28,
+        "ordering_correct": 28,
+        "grouped_offset_total": 1,
+        "grouped_offset_correct": 1,
+        "timed": 9,
+        "duplicate_keys": 0,
+        "entity_total": 3,
+        "entity_correct": 3,
+        "role_total": 2,
+        "role_correct": 2,
+        "conflict_link_total": 1,
+        "conflict_link_correct": 1,
+        "reference_total": 769,
+        "reference_correct": 769
+      },
+      "mean_neighborhood_ms": 78.567,
+      "example_path": [
+        {
+          "id": "654a1636021a9417037f42f6f6fd12ccc7555224f156543882667eb2dc01eba1",
+          "label": "TX41"
+        },
+        {
+          "id": "58befee523120f749d75bb3e099d2831e2a89fcb04d4eb728992d62c11e36ff4",
+          "label": "TX41 / reviewer / Nera Vossel"
+        },
+        {
+          "id": "8a7d7827bc89a3477b10b7f3d62c176c4c1850c5dbd7084675e44f07712d1698",
+          "label": "Nera Vossel"
+        }
+      ],
+      "example_sources": [
+        [
+          {
+            "case_id": "CASE001",
+            "chunk_id": "0eade647f9a7a785089f00152ad2bb74f89aac8c86519baad943938c46611da0",
+            "document_id": "CASE001-D01",
+            "end_char": null,
+            "excerpt": "The sole reviewer of TX41 was Nera Vossel.",
+            "filename": "CASE001-D01.pdf",
+            "location": {
+              "line": 8,
+              "page": 1
+            },
+            "sha256": "b1a8d8d559d9a023d66194fcba184323dc471002215b1e386c7965f40c421775",
+            "start_char": null
+          }
+        ],
+        [
+          {
+            "case_id": "CASE001",
+            "chunk_id": "0eade647f9a7a785089f00152ad2bb74f89aac8c86519baad943938c46611da0",
+            "document_id": "CASE001-D01",
+            "end_char": null,
+            "excerpt": "The sole reviewer of TX41 was Nera Vossel.",
+            "filename": "CASE001-D01.pdf",
+            "location": {
+              "line": 8,
+              "page": 1
+            },
+            "sha256": "b1a8d8d559d9a023d66194fcba184323dc471002215b1e386c7965f40c421775",
+            "start_char": null
+          }
+        ]
+      ]
+    },
+    "CASE002": {
+      "stats": {
+        "case_id": "CASE002",
+        "version": "c8aa9db19cbd8784a00738fa27efd6c523443e85f03222f706e64411c5c004d5",
+        "events": 31,
+        "timed": 8,
+        "active_conflicts": 21,
+        "cached": true,
+        "changed_records": 0,
+        "nodes": 108,
+        "edges": 285,
+        "node_types": {
+          "Evidence Document": 10,
+          "Extracted Fact": 37,
+          "Device": 2,
+          "Session": 2,
+          "Location": 3,
+          "Person": 2,
+          "Identifier": 2,
+          "Event": 31,
+          "Time": 8,
+          "Contradiction": 11
+        },
+        "edge_types": {
+          "supported_by": 92,
+          "associated_with": 70,
+          "mentioned_in": 22,
+          "related_to": 29,
+          "contradicted_by": 22,
+          "derived_from": 40,
+          "occurred_on": 8,
+          "occurred_at": 2
+        },
+        "components": [
+          108
+        ]
+      },
+      "counts": {
+        "timestamp_total": 8,
+        "timestamp_correct": 8,
+        "receipt_not_backdated_total": 1,
+        "receipt_not_backdated_correct": 1,
+        "precision_correct": 8,
+        "precision_total": 8,
+        "recall_correct": 8,
+        "recall_total": 8,
+        "ordering_total": 21,
+        "ordering_correct": 21,
+        "grouped_offset_total": 1,
+        "grouped_offset_correct": 1,
+        "timed": 8,
+        "duplicate_keys": 0,
+        "entity_total": 3,
+        "entity_correct": 3,
+        "role_total": 2,
+        "role_correct": 2,
+        "conflict_link_total": 1,
+        "conflict_link_correct": 1,
+        "reference_total": 741,
+        "reference_correct": 741
+      },
+      "mean_neighborhood_ms": 89.614,
+      "example_path": [
+        {
+          "id": "3cb4b8e0bf6ffb5c275b8e4fbb7edc330283ee57a4eef44d2709410cdb6e1609",
+          "label": "S7"
+        },
+        {
+          "id": "a4b989cc4bba67c08af45314fc18c2e9de1affd05ac4f72d746b1f6db2393124",
+          "label": "S7 / owner / Olin Veyro"
+        },
+        {
+          "id": "e7cb568cc6990879bc5adfcf289b3102cd64010fb59ba077195c390a19bb122a",
+          "label": "Olin Veyro"
+        }
+      ],
+      "example_sources": [
+        [
+          {
+            "case_id": "CASE002",
+            "chunk_id": "de691d5c00cc236b23d9a9d52e9cdd7d9c2a3244db7df95e8253b119b0f6e429",
+            "document_id": "CASE002-D01",
+            "end_char": null,
+            "excerpt": "The sole account owner for S7 was Olin Veyro.",
+            "filename": "CASE002-D01.pdf",
+            "location": {
+              "line": 8,
+              "page": 1
+            },
+            "sha256": "323f3c11e514a9fd425f6fdd0d54a72aa5cee21809996c6c484858310d4a46dc",
+            "start_char": null
+          }
+        ],
+        [
+          {
+            "case_id": "CASE002",
+            "chunk_id": "de691d5c00cc236b23d9a9d52e9cdd7d9c2a3244db7df95e8253b119b0f6e429",
+            "document_id": "CASE002-D01",
+            "end_char": null,
+            "excerpt": "The sole account owner for S7 was Olin Veyro.",
+            "filename": "CASE002-D01.pdf",
+            "location": {
+              "line": 8,
+              "page": 1
+            },
+            "sha256": "323f3c11e514a9fd425f6fdd0d54a72aa5cee21809996c6c484858310d4a46dc",
+            "start_char": null
+          }
+        ]
+      ]
+    },
+    "CASE003": {
+      "stats": {
+        "case_id": "CASE003",
+        "version": "5c4c39fae1167c3ebbe971f72abf3f608d5a9204e51e373ffff94cb39642d745",
+        "events": 31,
+        "timed": 9,
+        "active_conflicts": 21,
+        "cached": true,
+        "changed_records": 0,
+        "nodes": 111,
+        "edges": 297,
+        "node_types": {
+          "Evidence Document": 10,
+          "Extracted Fact": 38,
+          "Load": 2,
+          "Location": 6,
+          "Person": 2,
+          "Identifier": 2,
+          "Event": 31,
+          "Time": 9,
+          "Contradiction": 11
+        },
+        "edge_types": {
+          "supported_by": 93,
+          "contradicted_by": 22,
+          "associated_with": 73,
+          "mentioned_in": 24,
+          "related_to": 32,
+          "derived_from": 41,
+          "occurred_on": 9,
+          "occurred_at": 3
+        },
+        "components": [
+          111
+        ]
+      },
+      "counts": {
+        "timestamp_total": 9,
+        "timestamp_correct": 9,
+        "precision_correct": 8,
+        "precision_total": 8,
+        "recall_correct": 8,
+        "recall_total": 8,
+        "ordering_total": 28,
+        "ordering_correct": 28,
+        "grouped_offset_total": 1,
+        "grouped_offset_correct": 1,
+        "timed": 9,
+        "duplicate_keys": 0,
+        "entity_total": 3,
+        "entity_correct": 3,
+        "role_total": 2,
+        "role_correct": 2,
+        "conflict_link_total": 1,
+        "conflict_link_correct": 1,
+        "reference_total": 774,
+        "reference_correct": 774
+      },
+      "mean_neighborhood_ms": 73.036,
+      "example_path": [
+        {
+          "id": "af18aa4f5e6fe5ab5718c281d0d1fbed6dee5d835fc05e7bccc53d7ee589fee9",
+          "label": "L6"
+        },
+        {
+          "id": "1589401bdc859d8f5bd0fe71da2d0a01972aef6fb100a17c25627c610d82c25f",
+          "label": "L6 / clerk / Rilo Fanet"
+        },
+        {
+          "id": "6c5d481fa616199047ee9857cb7a2f9402436466c40bf79580ea204da1afe453",
+          "label": "Rilo Fanet"
+        }
+      ],
+      "example_sources": [
+        [
+          {
+            "case_id": "CASE003",
+            "chunk_id": "4ab95200a0baf89cbac44ea1a79adf7af222139107eec5ba16abf08632afb287",
+            "document_id": "CASE003-D01",
+            "end_char": null,
+            "excerpt": "The only receiving clerk for L6 was Rilo Fanet.",
+            "filename": "CASE003-D01.pdf",
+            "location": {
+              "line": 8,
+              "page": 1
+            },
+            "sha256": "0c9ac471b22077bc7ea2ba23e2790151f45aaad95e616d61464fbcc9241453c6",
+            "start_char": null
+          }
+        ],
+        [
+          {
+            "case_id": "CASE003",
+            "chunk_id": "4ab95200a0baf89cbac44ea1a79adf7af222139107eec5ba16abf08632afb287",
+            "document_id": "CASE003-D01",
+            "end_char": null,
+            "excerpt": "The only receiving clerk for L6 was Rilo Fanet.",
+            "filename": "CASE003-D01.pdf",
+            "location": {
+              "line": 8,
+              "page": 1
+            },
+            "sha256": "0c9ac471b22077bc7ea2ba23e2790151f45aaad95e616d61464fbcc9241453c6",
+            "start_char": null
+          }
+        ]
+      ]
+    }
+  },
+  "totals": {
+    "timestamp_total": 26,
+    "timestamp_correct": 26,
+    "precision_correct": 24,
+    "precision_total": 24,
+    "recall_correct": 24,
+    "recall_total": 24,
+    "ordering_total": 77,
+    "ordering_correct": 77,
+    "grouped_offset_total": 3,
+    "grouped_offset_correct": 3,
+    "timed": 26,
+    "duplicate_keys": 0,
+    "entity_total": 9,
+    "entity_correct": 9,
+    "role_total": 6,
+    "role_correct": 6,
+    "conflict_link_total": 3,
+    "conflict_link_correct": 3,
+    "reference_total": 2284,
+    "reference_correct": 2284,
+    "receipt_not_backdated_total": 1,
+    "receipt_not_backdated_correct": 1
+  }
+}

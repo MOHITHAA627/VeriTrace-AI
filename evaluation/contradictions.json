@@ -1,0 +1,1694 @@
+{
+  "outcomes": {
+    "nli": {
+      "potential_contradiction": 35,
+      "consistent": 0,
+      "ambiguous": 25,
+      "insufficient_information": 0,
+      "unrelated": 0
+    },
+    "rules": {
+      "potential_contradiction": 30,
+      "consistent": 5,
+      "ambiguous": 0,
+      "insufficient_information": 25,
+      "unrelated": 0
+    },
+    "hybrid": {
+      "potential_contradiction": 30,
+      "consistent": 5,
+      "ambiguous": 0,
+      "insufficient_information": 25,
+      "unrelated": 0
+    }
+  },
+  "model": "cross-encoder/nli-deberta-v3-xsmall",
+  "labels": {
+    "0": "contradiction",
+    "1": "entailment",
+    "2": "neutral"
+  },
+  "cases": {
+    "CASE001": {
+      "case_id": "CASE001",
+      "version": "91479e9c2414769a0501233ebb46149a4f83e1a458a3f80dd31b3dc0303aab8d",
+      "detection_mode": "hybrid",
+      "warning": null,
+      "model": "cross-encoder/nli-deberta-v3-xsmall",
+      "llm_extraction": false,
+      "facts": 40,
+      "derived": 2,
+      "candidates": 14,
+      "outcomes": {
+        "potential_contradiction": 10,
+        "consistent": 3,
+        "insufficient_information": 1
+      },
+      "contradictions": 10,
+      "categories": {
+        "temporal": 1,
+        "numerical": 2,
+        "spatial": 1,
+        "identity": 3,
+        "sequential": 1,
+        "semantic": 2
+      }
+    },
+    "CASE002": {
+      "case_id": "CASE002",
+      "version": "7b156707474e1f4122ed651f7198384628c8171316c9182b54c50facba3e6181",
+      "detection_mode": "hybrid",
+      "warning": null,
+      "model": "cross-encoder/nli-deberta-v3-xsmall",
+      "llm_extraction": false,
+      "facts": 37,
+      "derived": 2,
+      "candidates": 16,
+      "outcomes": {
+        "potential_contradiction": 11,
+        "consistent": 4,
+        "insufficient_information": 1
+      },
+      "contradictions": 11,
+      "categories": {
+        "temporal": 1,
+        "numerical": 3,
+        "spatial": 1,
+        "identity": 3,
+        "sequential": 1,
+        "semantic": 2
+      }
+    },
+    "CASE003": {
+      "case_id": "CASE003",
+      "version": "2335601a588979e5a26308e0e64b0583cca0ead3033fa2261ebc9926d90a2a47",
+      "detection_mode": "hybrid",
+      "warning": null,
+      "model": "cross-encoder/nli-deberta-v3-xsmall",
+      "llm_extraction": false,
+      "facts": 38,
+      "derived": 2,
+      "candidates": 16,
+      "outcomes": {
+        "potential_contradiction": 11,
+        "consistent": 4,
+        "insufficient_information": 1
+      },
+      "contradictions": 11,
+      "categories": {
+        "temporal": 1,
+        "numerical": 3,
+        "spatial": 2,
+        "identity": 2,
+        "sequential": 1,
+        "semantic": 2
+      }
+    }
+  },
+  "metrics": {
+    "nli": {
+      "tp": 22,
+      "fp": 13,
+      "tn": 17,
+      "fn": 8,
+      "precision": 0.6286,
+      "recall": 0.7333,
+      "f1": 0.6769,
+      "fpr": 0.4333,
+      "uncertain": 25,
+      "mean_ms": 76.321
+    },
+    "rules": {
+      "tp": 30,
+      "fp": 0,
+      "tn": 30,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "uncertain": 25,
+      "mean_ms": 0.132
+    },
+    "hybrid": {
+      "tp": 30,
+      "fp": 0,
+      "tn": 30,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "uncertain": 25,
+      "mean_ms": 76.454
+    }
+  },
+  "categories": {
+    "ambiguous": {
+      "nli": {
+        "tp": 0,
+        "fp": 1,
+        "tn": 2,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "fpr": 0.3333,
+        "uncertain": 2
+      },
+      "rules": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 3,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 3
+      },
+      "hybrid": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 3,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 3
+      }
+    },
+    "correction": {
+      "nli": {
+        "tp": 0,
+        "fp": 2,
+        "tn": 1,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "fpr": 0.6667,
+        "uncertain": 1
+      },
+      "rules": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 3,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 3
+      },
+      "hybrid": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 3,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 3
+      }
+    },
+    "detail": {
+      "nli": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 9,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 9
+      },
+      "rules": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 9,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 9
+      },
+      "hybrid": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 9,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 9
+      }
+    },
+    "different_event": {
+      "nli": {
+        "tp": 0,
+        "fp": 6,
+        "tn": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "fpr": 1.0,
+        "uncertain": 0
+      },
+      "rules": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 6,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 6
+      },
+      "hybrid": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 6,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 6
+      }
+    },
+    "identity": {
+      "nli": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      },
+      "rules": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      },
+      "hybrid": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      }
+    },
+    "location": {
+      "nli": {
+        "tp": 2,
+        "fp": 0,
+        "tn": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8,
+        "fpr": null,
+        "uncertain": 1
+      },
+      "rules": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      },
+      "hybrid": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      }
+    },
+    "multi_document": {
+      "nli": {
+        "tp": 4,
+        "fp": 0,
+        "tn": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "f1": 0.8,
+        "fpr": null,
+        "uncertain": 2
+      },
+      "rules": {
+        "tp": 6,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      }
+    },
+    "numerical": {
+      "nli": {
+        "tp": 1,
+        "fp": 0,
+        "tn": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857,
+        "fpr": null,
+        "uncertain": 5
+      },
+      "rules": {
+        "tp": 6,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      }
+    },
+    "paraphrase": {
+      "nli": {
+        "tp": 0,
+        "fp": 1,
+        "tn": 5,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "fpr": 0.1667,
+        "uncertain": 5
+      },
+      "rules": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 6,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 3
+      },
+      "hybrid": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 6,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 3
+      }
+    },
+    "semantic": {
+      "nli": {
+        "tp": 6,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      },
+      "rules": {
+        "tp": 6,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      },
+      "hybrid": {
+        "tp": 6,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      }
+    },
+    "sequence": {
+      "nli": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      },
+      "rules": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      },
+      "hybrid": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      }
+    },
+    "temporal": {
+      "nli": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      },
+      "rules": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      },
+      "hybrid": {
+        "tp": 3,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": null,
+        "uncertain": 0
+      }
+    },
+    "timezone": {
+      "nli": {
+        "tp": 0,
+        "fp": 3,
+        "tn": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "fpr": 1.0,
+        "uncertain": 0
+      },
+      "rules": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 3,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 1
+      },
+      "hybrid": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 3,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "fpr": 0.0,
+        "uncertain": 1
+      }
+    }
+  },
+  "question_coverage": {
+    "nli": 8,
+    "rules": 12,
+    "hybrid": 12
+  },
+  "unjudged": [
+    "96a6f316cf789b8f78f37be39531dfe42eea797108bbc53719676adc2ee76cd2",
+    "fad71dbea06c2e431f41778fe701e5020de6b85f81bec1b6f469814584f19558"
+  ],
+  "pairs": [
+    {
+      "pair_id": "CASE001-P01",
+      "category": "temporal",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.993508
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.985744
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE001-P02",
+      "category": "numerical",
+      "positive": true,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.861251
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.541389
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE001-P03",
+      "category": "location",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.99692
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.99844
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE001-P04",
+      "category": "identity",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.972813
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.857699
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE001-P05",
+      "category": "sequence",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.988411
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.955147
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE001-P06",
+      "category": "semantic",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.996952
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.999191
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE001-P07",
+      "category": "numerical",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.987478
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.998822
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE001-P08",
+      "category": "semantic",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.991119
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.999399
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE001-P09",
+      "category": "multi_document",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.990339
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.989282
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE001-P10",
+      "category": "multi_document",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.997267
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.995205
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE001-P11",
+      "category": "timezone",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.998264
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.99839
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE001-P12",
+      "category": "correction",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.979182
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.959314
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE001-P13",
+      "category": "detail",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "entailment",
+          "score": 0.976605
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.998166
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE001-P14",
+      "category": "different_event",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.801972
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.953452
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE001-P15",
+      "category": "paraphrase",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "entailment",
+          "score": 0.985848
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.975422
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE001-P16",
+      "category": "detail",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.808867
+        },
+        "reverse": {
+          "label": "entailment",
+          "score": 0.990277
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE001-P17",
+      "category": "different_event",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.976404
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.988908
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE001-P18",
+      "category": "paraphrase",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.889415
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.606013
+        }
+      },
+      "rules": "consistent",
+      "hybrid": "consistent"
+    },
+    {
+      "pair_id": "CASE001-P19",
+      "category": "detail",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.889794
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.932751
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE001-P20",
+      "category": "ambiguous",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.586354
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.974588
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE002-P01",
+      "category": "temporal",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.996066
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.989637
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE002-P02",
+      "category": "numerical",
+      "positive": true,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.836514
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.539579
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE002-P03",
+      "category": "location",
+      "positive": true,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.594837
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.973959
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE002-P04",
+      "category": "identity",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.715929
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.919947
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE002-P05",
+      "category": "sequence",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.585862
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.993957
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE002-P06",
+      "category": "semantic",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.998259
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.999443
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE002-P07",
+      "category": "semantic",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.995552
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.999514
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE002-P08",
+      "category": "numerical",
+      "positive": true,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.997904
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.498859
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE002-P09",
+      "category": "multi_document",
+      "positive": true,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.987401
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.913853
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE002-P10",
+      "category": "multi_document",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.996256
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.993606
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE002-P11",
+      "category": "timezone",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.991762
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.993775
+        }
+      },
+      "rules": "consistent",
+      "hybrid": "consistent"
+    },
+    {
+      "pair_id": "CASE002-P12",
+      "category": "correction",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.695614
+        },
+        "reverse": {
+          "label": "entailment",
+          "score": 0.49717
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE002-P13",
+      "category": "detail",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.98353
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.881581
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE002-P14",
+      "category": "different_event",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.887697
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.939727
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE002-P15",
+      "category": "paraphrase",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.994145
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.917649
+        }
+      },
+      "rules": "consistent",
+      "hybrid": "consistent"
+    },
+    {
+      "pair_id": "CASE002-P16",
+      "category": "detail",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.433846
+        },
+        "reverse": {
+          "label": "entailment",
+          "score": 0.946761
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE002-P17",
+      "category": "different_event",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.941234
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.975931
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE002-P18",
+      "category": "paraphrase",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.927001
+        },
+        "reverse": {
+          "label": "entailment",
+          "score": 0.988153
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE002-P19",
+      "category": "detail",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "entailment",
+          "score": 0.977694
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.959096
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE002-P20",
+      "category": "ambiguous",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.586551
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.634264
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE003-P01",
+      "category": "temporal",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.991851
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.987311
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE003-P02",
+      "category": "numerical",
+      "positive": true,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.540295
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.971083
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE003-P03",
+      "category": "location",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.997263
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.998451
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE003-P04",
+      "category": "identity",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.821902
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.839207
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE003-P05",
+      "category": "sequence",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.989292
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.990165
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE003-P06",
+      "category": "semantic",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.99645
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.999035
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE003-P07",
+      "category": "semantic",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.69431
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.999295
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE003-P08",
+      "category": "numerical",
+      "positive": true,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.620714
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.688335
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE003-P09",
+      "category": "multi_document",
+      "positive": true,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.86298
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.946066
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE003-P10",
+      "category": "multi_document",
+      "positive": true,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.992764
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.944188
+        }
+      },
+      "rules": "potential_contradiction",
+      "hybrid": "potential_contradiction"
+    },
+    {
+      "pair_id": "CASE003-P11",
+      "category": "timezone",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.995858
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.994578
+        }
+      },
+      "rules": "consistent",
+      "hybrid": "consistent"
+    },
+    {
+      "pair_id": "CASE003-P12",
+      "category": "correction",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.97222
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.940868
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE003-P13",
+      "category": "detail",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "entailment",
+          "score": 0.982831
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.98542
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE003-P14",
+      "category": "different_event",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.917602
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.915512
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE003-P15",
+      "category": "paraphrase",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "entailment",
+          "score": 0.977931
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.895337
+        }
+      },
+      "rules": "consistent",
+      "hybrid": "consistent"
+    },
+    {
+      "pair_id": "CASE003-P16",
+      "category": "detail",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.879826
+        },
+        "reverse": {
+          "label": "entailment",
+          "score": 0.917408
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE003-P17",
+      "category": "different_event",
+      "positive": false,
+      "nli": "potential_contradiction",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.978971
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.97518
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE003-P18",
+      "category": "paraphrase",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.841879
+        },
+        "reverse": {
+          "label": "entailment",
+          "score": 0.989828
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE003-P19",
+      "category": "detail",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "contradiction",
+          "score": 0.713818
+        },
+        "reverse": {
+          "label": "neutral",
+          "score": 0.993158
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    },
+    {
+      "pair_id": "CASE003-P20",
+      "category": "ambiguous",
+      "positive": false,
+      "nli": "ambiguous",
+      "scores": {
+        "forward": {
+          "label": "neutral",
+          "score": 0.750113
+        },
+        "reverse": {
+          "label": "contradiction",
+          "score": 0.906145
+        }
+      },
+      "rules": "insufficient_information",
+      "hybrid": "insufficient_information"
+    }
+  ]
+}

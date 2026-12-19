@@ -1,0 +1,76 @@
+{
+  "mode": "dry",
+  "rows": [
+    {
+      "question_id": "CASE001-Q01",
+      "category": "single_document",
+      "should_abstain": false,
+      "source_count": 49,
+      "omitted": false,
+      "input_bytes": 15779,
+      "review": {
+        "semantically_correct": null,
+        "unsupported_assertions": null
+      }
+    },
+    {
+      "question_id": "CASE002-Q06",
+      "category": "multi_document",
+      "should_abstain": false,
+      "source_count": 36,
+      "omitted": false,
+      "input_bytes": 12474,
+      "review": {
+        "semantically_correct": null,
+        "unsupported_assertions": null
+      }
+    },
+    {
+      "question_id": "CASE003-Q10",
+      "category": "contradiction",
+      "should_abstain": false,
+      "source_count": 56,
+      "omitted": false,
+      "input_bytes": 17474,
+      "review": {
+        "semantically_correct": null,
+        "unsupported_assertions": null
+      }
+    },
+    {
+      "question_id": "CASE001-Q14",
+      "category": "timeline",
+      "should_abstain": false,
+      "source_count": 50,
+      "omitted": false,
+      "input_bytes": 15880,
+      "review": {
+        "semantically_correct": null,
+        "unsupported_assertions": null
+      }
+    },
+    {
+      "question_id": "CASE002-Q17",
+      "category": "unanswerable",
+      "should_abstain": true,
+      "source_count": 57,
+      "omitted": false,
+      "input_bytes": 17776,
+      "review": {
+        "semantically_correct": null,
+        "unsupported_assertions": null
+      }
+    }
+  ],
+  "summary": {
+    "completed": 0,
+    "citation_validity": null,
+    "gold_citation_coverage": null,
+    "normalized_exact_match": null,
+    "abstention_accuracy": null,
+    "unsupported_abstention": null,
+    "average_ms": null,
+    "semantic_correctness": null,
+    "unsupported_factual_assertions": null
+  }
+}

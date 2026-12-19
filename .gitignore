@@ -22,3 +22,6 @@ datasets/*
 
 .chroma/
 models/
+
+evaluation/rag_pilot.json
+evaluation/rag_full.json

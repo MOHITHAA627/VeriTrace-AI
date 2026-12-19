@@ -1,0 +1,67 @@
+ .env.example                                       |    3 [32m+[m
+ .gitattributes                                     |    4 [32m+[m
+ .gitignore                                         |   21 [32m+[m
+ README.md                                          |   90 [32m+[m
+ backend/__init__.py                                |    1 [32m+[m
+ backend/api.py                                     |   52 [32m+[m
+ backend/chunking.py                                |   64 [32m+[m
+ backend/main.py                                    |   26 [32m+[m
+ backend/models.py                                  |   87 [32m+[m
+ backend/parsers.py                                 |  133 [32m++[m
+ backend/store.py                                   |  150 [32m++[m
+ backend/test_ingestion.py                          |  189 [32m++[m
+ backend/test_main.py                               |   31 [32m+[m
+ datasets/.gitkeep                                  |    0
+ .../synthetic/CASE001/evidence/CASE001-D01.pdf     |  Bin [31m0[m -> [32m1974[m bytes
+ .../synthetic/CASE001/evidence/CASE001-D02.txt     |    9 [32m+[m
+ .../synthetic/CASE001/evidence/CASE001-D03.csv     |    6 [32m+[m
+ .../synthetic/CASE001/evidence/CASE001-D04.json    |   26 [32m+[m
+ .../synthetic/CASE001/evidence/CASE001-D05.txt     |    9 [32m+[m
+ .../synthetic/CASE001/evidence/CASE001-D06.csv     |    4 [32m+[m
+ .../synthetic/CASE001/evidence/CASE001-D07.json    |   26 [32m+[m
+ .../synthetic/CASE001/evidence/CASE001-D08.pdf     |  Bin [31m0[m -> [32m1914[m bytes
+ .../synthetic/CASE001/evidence/CASE001-D09.txt     |    8 [32m+[m
+ .../synthetic/CASE001/evidence/CASE001-D10.txt     |    8 [32m+[m
+ datasets/synthetic/CASE001/manifest.json           |   88 [32m+[m
+ .../synthetic/CASE002/evidence/CASE002-D01.pdf     |  Bin [31m0[m -> [32m2018[m bytes
+ .../synthetic/CASE002/evidence/CASE002-D02.txt     |    9 [32m+[m
+ .../synthetic/CASE002/evidence/CASE002-D03.csv     |    6 [32m+[m
+ .../synthetic/CASE002/evidence/CASE002-D04.json    |   26 [32m+[m
+ .../synthetic/CASE002/evidence/CASE002-D05.txt     |    9 [32m+[m
+ .../synthetic/CASE002/evidence/CASE002-D06.csv     |    4 [32m+[m
+ .../synthetic/CASE002/evidence/CASE002-D07.json    |   26 [32m+[m
+ .../synthetic/CASE002/evidence/CASE002-D08.pdf     |  Bin [31m0[m -> [32m1912[m bytes
+ .../synthetic/CASE002/evidence/CASE002-D09.txt     |    8 [32m+[m
+ .../synthetic/CASE002/evidence/CASE002-D10.txt     |    8 [32m+[m
+ datasets/synthetic/CASE002/manifest.json           |   88 [32m+[m
+ .../synthetic/CASE003/evidence/CASE003-D01.pdf     |  Bin [31m0[m -> [32m1982[m bytes
+ .../synthetic/CASE003/evidence/CASE003-D02.txt     |    9 [32m+[m
+ .../synthetic/CASE003/evidence/CASE003-D03.csv     |    6 [32m+[m
+ .../synthetic/CASE003/evidence/CASE003-D04.json    |   26 [32m+[m
+ .../synthetic/CASE003/evidence/CASE003-D05.txt     |    9 [32m+[m
+ .../synthetic/CASE003/evidence/CASE003-D06.csv     |    4 [32m+[m
+ .../synthetic/CASE003/evidence/CASE003-D07.json    |   26 [32m+[m
+ .../synthetic/CASE003/evidence/CASE003-D08.pdf     |  Bin [31m0[m -> [32m1923[m bytes
+ .../synthetic/CASE003/evidence/CASE003-D09.txt     |    8 [32m+[m
+ .../synthetic/CASE003/evidence/CASE003-D10.txt     |    8 [32m+[m
+ datasets/synthetic/CASE003/manifest.json           |   88 [32m+[m
+ docs/.gitkeep                                      |    0
+ docs/dataset.md                                    |   67 [32m+[m
+ docs/ingestion.md                                  |   89 [32m+[m
+ evaluation/.gitkeep                                |    0
+ evaluation/authoring/CASE001.txt                   |   98 [32m++[m
+ evaluation/authoring/CASE002.txt                   |   99 [32m++[m
+ evaluation/authoring/CASE003.txt                   |   98 [32m++[m
+ evaluation/pairs.json                              | 1677 [32m++++++++++++++++++[m
+ evaluation/questions.json                          | 1520 [32m++++++++++++++++[m
+ evaluation/test_dataset.py                         |   44 [32m+[m
+ frontend/index.html                                |   12 [32m+[m
+ frontend/package-lock.json                         | 1838 [32m++++++++++++++++++++[m
+ frontend/package.json                              |   21 [32m+[m
+ frontend/src/main.tsx                              |   28 [32m+[m
+ frontend/tsconfig.json                             |   11 [32m+[m
+ frontend/vite.config.ts                            |   12 [32m+[m
+ requirements.txt                                   |    8 [32m+[m
+ scripts/generate.py                                |  110 [32m++[m
+ scripts/validate.py                                |  124 [32m++[m
+ 66 files changed, 7259 insertions(+)

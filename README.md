@@ -107,3 +107,74 @@ and full inference tests. Run the offline benchmark from the repository root.
 
 Outputs include a [performance comparison](evaluation/retrieval.md) and
 [per-query JSON](evaluation/retrieval.json). Retrieval scores measure relevance.
+
+## Phase 5 evidence-grounded assistant
+
+Install requirements in the root .venv, configure one provider in the process
+environment or a private root .env and follow [RAG setup](docs/rag.md).
+Use LLM_PROVIDER=openai or LLM_PROVIDER=gemini with the corresponding API key
+and account-accessible model ID. The existing local retrieval API works without
+an LLM configuration.
+
+Check GET /api/llm/status before calling POST /api/cases/{case_id}/ask.
+Asking sends fictional evidence to the selected provider and can incur charges.
+The default evaluation is local only.
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.evaluate_rag
+```
+
+## Phase 6 cross-document discrepancies
+
+[Model setup, API examples and human review](docs/contradictions.md) describe
+how to analyze each ingested case with local rules and optional three-way NLI.
+POST /api/cases/{case_id}/contradictions/analyze runs hybrid analysis by default.
+GET /api/cases/{case_id}/contradictions lists review items. The assistant
+can retrieve linked source excerpts outside its initial search results.
+
+The supplied evidence produced 115 facts including six derived relationships,
+32 possible discrepancies and 30 event/property clusters. These are review
+leads. The offline benchmark reported 25 unresolved controls for both rules
+and hybrid. See the [comparison](evaluation/contradictions.md) and
+[per-group results](evaluation/contradictions.json).
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.evaluate_contradictions
+```
+
+## Phase 7 verified answers
+
+The existing ask route now validates original source versions, checks
+individual claims, and can make one additional provider call after targeted
+retrieval. See [validation setup, API examples and limitations](docs/validation.md).
+Use the returned query_id with the validation and citations GET routes.
+
+The [offline comparison](evaluation/validation.md) uses an extractive mock.
+Read the [manual sample review](evaluation/validation_review.md) alongside
+the [machine-readable results](evaluation/validation.json). Reproduce it
+with the local indexes and the server stopped.
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.evaluate_validation
+```
+
+## Phase 8 investigation timeline and evidence graph
+
+Run the API after ingestion. Both projections use the existing local facts,
+source references and review states. Generating either projection also
+updates the other. No live LLM is required for graph and timeline browsing.
+
+```powershell
+$case = "http://127.0.0.1:8000/api/cases/CASE001"
+Invoke-RestMethod -Method Post "$case/timeline/generate"
+Invoke-RestMethod "$case/timeline?timing=normalized"
+Invoke-RestMethod "$case/graph?node_type=Transaction"
+.\.venv\Scripts\python.exe -m scripts.evaluate_investigation
+```
+
+See [time handling and filters](docs/timeline.md),
+[NetworkX traversal and Cytoscape elements](docs/knowledge_graph.md) and
+[offline evaluation](evaluation/investigation.md). The supplied cases have
+93 event-related records including 26 normalized timeline points. Unordered
+assertions are preserved separately from dated events. Graph connections and
+conflicting accounts require human review.

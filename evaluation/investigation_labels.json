@@ -1,0 +1,185 @@
+{
+  "CASE001": {
+    "date": "2026-03-12",
+    "D04": [
+      [
+        "TX41",
+        "release",
+        "10:08"
+      ],
+      [
+        "TX41",
+        "settlement",
+        "10:12"
+      ],
+      [
+        "TX42",
+        "settlement",
+        "10:25"
+      ],
+      [
+        null,
+        "reconciliation",
+        "10:31"
+      ]
+    ],
+    "D07": [
+      [
+        "TX41",
+        "submission",
+        "09:20"
+      ],
+      [
+        "TX42",
+        "submission",
+        "09:27"
+      ],
+      [
+        "TX41",
+        "queue_assignment",
+        "09:40"
+      ],
+      [
+        "TX41",
+        "risk_flag",
+        "09:42"
+      ]
+    ],
+    "offset": [
+      5,
+      "10:12"
+    ],
+    "path": [
+      "TX41",
+      "Transaction",
+      "reviewer",
+      "Nera Vossel",
+      "Person",
+      "CASE001-D01",
+      8
+    ],
+    "negative": "TX42"
+  },
+  "CASE002": {
+    "date": "2026-04-07",
+    "D04": [
+      [
+        "S7",
+        "start",
+        "08:11"
+      ],
+      [
+        "S7",
+        "end",
+        "08:29"
+      ],
+      [
+        "S8",
+        "start",
+        "08:35"
+      ],
+      [
+        "S8",
+        "end",
+        "08:50"
+      ]
+    ],
+    "D07": [
+      [
+        "S7",
+        "read_only_change",
+        "08:17"
+      ],
+      [
+        "S7",
+        "device_record",
+        null
+      ],
+      [
+        null,
+        "alarm",
+        "08:24"
+      ],
+      [
+        null,
+        "review_request",
+        "09:05"
+      ]
+    ],
+    "offset": [
+      5,
+      "08:29"
+    ],
+    "path": [
+      "S7",
+      "Session",
+      "owner",
+      "Olin Veyro",
+      "Person",
+      "CASE002-D01",
+      8
+    ],
+    "negative": "S8"
+  },
+  "CASE003": {
+    "date": "2026-05-18",
+    "D04": [
+      [
+        "L6",
+        "arrival",
+        "06:14"
+      ],
+      [
+        "L6",
+        "inspection_end",
+        "06:32"
+      ],
+      [
+        "L7",
+        "arrival",
+        "06:45"
+      ],
+      [
+        "L7",
+        "inspection_end",
+        "07:10"
+      ]
+    ],
+    "D07": [
+      [
+        "L6",
+        "recount",
+        "06:29"
+      ],
+      [
+        "L6",
+        "bin_assignment",
+        "06:36"
+      ],
+      [
+        "L6",
+        "move",
+        "06:40"
+      ],
+      [
+        null,
+        "variance_submission",
+        "07:25"
+      ]
+    ],
+    "offset": [
+      5,
+      "06:32"
+    ],
+    "path": [
+      "L6",
+      "Load",
+      "clerk",
+      "Rilo Fanet",
+      "Person",
+      "CASE003-D01",
+      8
+    ],
+    "negative": "L7"
+  }
+}
