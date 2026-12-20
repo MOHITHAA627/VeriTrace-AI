@@ -8,8 +8,11 @@
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
+    "cytoscape": "^3.35.1",
+    "lucide-react": "^1.94.0",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "recharts": "^3.11.3"
   },
   "devDependencies": {
     "@types/react": "^19.1.0",

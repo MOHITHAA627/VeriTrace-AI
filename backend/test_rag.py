@@ -225,3 +225,17 @@ def test_real_hybrid_mock_generator(tmp_path, monkeypatch):
     monkeypatch.setattr(llm, "generate", generate)
     result = rag.ask(engine, "CASE001", rag.Ask(question="Which alias does the ledger list for TX41?"), CFG)
     assert result.citations[0].source_location == {"row_id": "R3"}
+
+
+def test_gemini_model_unavailable(monkeypatch):
+    cfg = llm.Settings.load(dict(LLM_PROVIDER="gemini", GEMINI_MODEL="test", GEMINI_API_KEY="dummy"))
+    def unavailable(*args):
+        error = RuntimeError("dummy")
+        error.code = 404
+        raise error
+
+    monkeypatch.setattr(llm, "gemini_text", unavailable)
+    with pytest.raises(llm.Failure) as caught:
+        llm.generate(cfg, "system", "payload")
+    assert caught.value.code == 502
+    assert "GEMINI_MODEL" in caught.value.detail and "dummy" not in caught.value.detail

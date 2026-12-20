@@ -108,6 +108,8 @@ def generate(cfg, system, payload):
             raise Failure(429, "Provider rate limit exceeded.") from None
         if code in (401, 403):
             raise Failure(503, "Provider rejected credentials or permissions.") from None
+        if cfg.provider == "gemini" and code == 404:
+            raise Failure(502, "Gemini returned HTTP 404. Check GEMINI_MODEL availability for this key and API version.") from None
         if code in (400, 404, 422):
             raise Failure(502, "Provider rejected the model or request configuration.") from None
         raise Failure(502, "LLM network or provider failure.") from None

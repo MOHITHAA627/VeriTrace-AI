@@ -1,180 +1,177 @@
-# VeriTrace AI
+﻿# VeriTrace AI
 
-HACKDAY 2.0 | FOR06 - ForensicQuery
+**Ask a question. Inspect the evidence. See where the records disagree.**
 
-This foundation includes a FastAPI health endpoint and a React status page.
-Use fictional data only. The local ingestion API processes fictional cases without API keys.
+HACKDAY 2.0 · FOR06 – ForensicQuery · Contradiction intelligence inspired by FOR07
 
-## First setup on Windows
+An investigator searching transaction logs, witness statements and reports may find two different amounts for the same payment. A single numerical answer could hide that disagreement. VeriTrace AI retrieves both accounts, checks claims against source excerpts and gives investigators a way to review each discrepancy.
 
-Run from the repository root in PowerShell with Python 3.12 and Node 22.17.1.
+![VeriTrace AI investigation overview](docs/phase9-overview.png)
+
+[Four-minute demo](docs/demo_script.md) · [Architecture](docs/architecture.md) · [Evaluation](docs/evaluation.md) · [Submission checklist](docs/submission_checklist.md)
+
+## What the investigator can do
+
+- Switch between three fictional cases and inspect file metadata, SHA-256 digests, extracted chunks and precise source locations.
+- Search by exact text or hybrid rank. Ask questions and open the cited page and line, row or JSON path in Evidence Explorer.
+- Compare conflicting statements side by side, inspect the detection method and record a review decision.
+- Separate normalized UTC events from undated assertions and trace connections through an interactive knowledge graph.
+- Inspect claim checks, abstentions and validated references for questions asked during the session. View historical synthetic benchmarks separately from case metrics.
+
+**Local synthetic prototype only.** There is no authentication or production authorization. Use loopback, fictional evidence and a private backend key. The selected cloud provider receives the question and retrieved excerpts. Local records include plaintext evidence, questions and review notes. A discrepancy does not establish guilt or intent.
+
+## Architecture and workflow
+
+```mermaid
+flowchart LR
+  UI[React and TypeScript] --> API[FastAPI]
+  Files[Case manifest and evidence] --> Parse[Parse and hash]
+  Parse --> DB[(SQLite)]
+  DB --> BM[BM25]
+  DB --> V[MiniLM and ChromaDB]
+  BM --> R[Reciprocal rank fusion]
+  V --> R
+  API --> R
+  DB --> D[Rules and optional DeBERTa NLI]
+  R --> L[Gemini or OpenAI]
+  D --> C[Claim and citation checks]
+  L --> C
+  C --> A[Answer, conflict or abstention]
+  D --> G[Timeline and NetworkX graph]
+  A --> UI
+  G --> UI
+```
+
+| Layer | Implementation |
+|---|---|
+| Interface | React 19, TypeScript, Vite, CSS, Lucide, Recharts, Cytoscape.js |
+| API and storage | Python 3.12, FastAPI, Pydantic, SQLite, persistent ChromaDB |
+| Evidence | PyMuPDF and Python text, CSV and JSON parsers |
+| Retrieval | all-MiniLM-L6-v2 CPU embeddings, BM25 keyword ranks and reciprocal rank fusion |
+| Reasoning | Gemini structured answers, optional OpenAI adapter, deterministic comparisons and bidirectional nli-deberta-v3-xsmall classification |
+| Investigation | Claim checks, review history, temporal normalization and directed NetworkX multigraph |
+
+## Setup on Windows
+
+The tested environment uses Python 3.12, Node.js 22 and npm 10. Install Git and use PowerShell from the repository root. A fresh installation needs internet access and space for the local model caches.
 
 ```powershell
-python -m venv .venv
+py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 npm.cmd --prefix frontend ci
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 ```
 
-## Development
+Edit the root `.env` privately. Choose a provider and model enabled for your account. The verified configuration uses the following fields. Fill the blank key locally.
 
-Start the API in one PowerShell terminal.
+```dotenv
+LLM_PROVIDER=gemini
+GEMINI_MODEL=gemini-3.5-flash-lite
+GEMINI_API_KEY=
+LLM_TIMEOUT=30
+LLM_MAX_OUTPUT_TOKENS=1024
+```
+
+For OpenAI, set `LLM_PROVIDER=openai`, `OPENAI_API_KEY` and `OPENAI_MODEL` with structured output support. Process settings override the provider file. Keep keys out of Vite variables. The optional `VITE_API_BASE_URL` contains only a trusted local API origin. The provider status route checks configuration. Generation tests actual access.
+
+### Cache the local models
+
+Use the default model names for the supplied indexes. Run these commands once with Hugging Face access before enabling offline tests.
 
 ```powershell
-.\.venv\Scripts\python.exe -m uvicorn backend.main:app --reload
+Remove-Item Env:HF_HUB_OFFLINE -ErrorAction SilentlyContinue
+.\.venv\Scripts\python.exe -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('sentence-transformers/all-MiniLM-L6-v2', device='cpu')"
+.\.venv\Scripts\python.exe -c "from huggingface_hub import snapshot_download; snapshot_download('cross-encoder/nli-deberta-v3-xsmall', allow_patterns=['*.json','model.safetensors','spm.model'], max_workers=1)"
 ```
 
-Start the frontend in another terminal from the same root.
+MiniLM also attempts a download during initial indexing. The NLI loader requires a local cache and can fall back to rules with a warning. See [retrieval](docs/retrieval.md) for the process override `VERITRACE_MODEL` and [contradictions](docs/contradictions.md) for `NLI_MODEL`.
+
+## Start the application
+
+In PowerShell at the repository root, start FastAPI in terminal 1.
+
+```powershell
+.\.venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
+```
+
+Start Vite in terminal 2 from the same directory.
 
 ```powershell
 npm.cmd --prefix frontend run dev
 ```
 
-Open http://127.0.0.1:5173 and check for "Backend: Connected".
-Vite proxies GET /health to http://127.0.0.1:8000/health during development.
-Refresh the page after restarting the API. For deployment, route /health to the API.
+Open [VeriTrace AI](http://127.0.0.1:5173) and [FastAPI Swagger UI](http://127.0.0.1:8000/docs). Vite proxies `/health` and `/api` to port 8000. Stop each server with Ctrl+C.
+
+### Prepare each case
+
+The repository includes original synthetic files. SQLite and ChromaDB are generated locally. On first use select **Investigation Cases → Ingest → Index** for each case. Wait for Indexed, then choose **Contradiction Intelligence → Analyze case**. Generate the timeline or graph to refresh both. Alternatively use a third PowerShell terminal.
+
+```powershell
+$api = 'http://127.0.0.1:8000'
+Invoke-RestMethod "$api/health"
+Invoke-RestMethod "$api/api/llm/status"
+foreach ($id in 'CASE001','CASE002','CASE003') {
+    $caseUrl = "$api/api/cases/$id"
+    Invoke-RestMethod -Method Post "$caseUrl/ingest"
+    Invoke-RestMethod -Method Post "$caseUrl/index"
+    Invoke-RestMethod -Method Post "$caseUrl/contradictions/analyze?mode=hybrid"
+    Invoke-RestMethod -Method Post "$caseUrl/timeline/generate"
+    Invoke-RestMethod "$caseUrl/index-status"
+}
+```
+
+Inspect returned warnings and detection mode. Ingestion and indexing can be repeated. Keep evaluation artifacts outside the evidence directories.
+
+## Try CASE001
+
+Select **AI Forensic Assistant**, choose each suggestion and press **Ask**. A request can use cloud quota.
+
+| Question | What to inspect |
+|---|---|
+| What was the recorded amount for transaction TX41? | The PDF records 8,400 LCR and CSV row R1 records 8,750 LCR. Click each citation to compare the 350 LCR discrepancy. |
+| Which alias does the ledger list for TX41? | B17 in CSV row R3 |
+| What was the callback recipient's phone number? | Insufficient evidence, with no invented number |
+
+![Live CASE001 result](docs/phase10-live.png)
+
+## Synthetic dataset and measured results
+
+The fictional cases cover suspicious financial transactions, unauthorized system access and inventory discrepancies. Each contains two PDFs, four text records, two CSV files and two JSON logs. The 30 documents produced 72 chunks, 32 discrepancy findings, 93 timeline records, 332 graph nodes and 882 relationships. Only 26 timeline records have normalized times.
+
+The retrieval benchmark includes 60 questions. Hybrid Recall@10 on the 48 answerable questions was **96.2%** and MRR was **0.780**. On 60 labeled contradiction groups, standalone DeBERTa F1 was 67.69%. Rules and hybrid tied at 100% F1, counting abstentions as non-flags. These are synthetic development results. [Evaluation details](docs/evaluation.md) explain the controls, false positives and limitations.
+
+## Repository
+
+```text
+backend/                  FastAPI, parsers, retrieval, validation, graph and tests
+frontend/src/             React pages, API client, shared UI and CSS
+datasets/synthetic/       Three manifests and evidence directories
+evaluation/               Labels, questions and benchmark artifacts
+scripts/                  Dataset validation and offline evaluators
+docs/                     Technical guides, screenshots and verification reports
+requirements.txt          Backend dependencies
+.env.example              Safe configuration template
+```
 
 ## Verification
 
+After caching both models, use the root environment. The real-model flag enables five optional checks. Hugging Face offline mode only controls local model loading.
+
 ```powershell
-.\.venv\Scripts\python.exe -m pytest -q backend
+.\.venv\Scripts\python.exe scripts/validate.py
+.\.venv\Scripts\python.exe -m pip check
+$env:VERITRACE_REAL_TESTS = '1'
+$env:HF_HUB_OFFLINE = '1'
+.\.venv\Scripts\python.exe -m pytest -q -rs
+npm.cmd --prefix frontend ls --depth=0
 npm.cmd --prefix frontend run build
 ```
 
-## Secrets
+The build runs TypeScript and Vite. There is no frontend unit-test script. See the [final report](docs/phase_10_final_report.md) for Chrome tests and the 144-test backend run. To rerun benchmarks after case preparation, use the [evaluation instructions](docs/evaluation.md).
 
-Keep .env.example blank. Store future secrets only in ignored local .env files
-or server environment variables. Never put secrets in frontend code or VITE_
-variables. Review staged files before committing. This phase reads no keys.
+## Limits and future work
 
-## Phase 2 synthetic benchmark
-
-CASE001 covers suspicious transactions, CASE002 suspected unauthorized access
-and CASE003 inventory discrepancies. Each fictional case has 10 documents
-(2 PDF, 4 TXT, 2 CSV, 2 JSON). Across the 30 documents there are 30 labeled
-conflicts, 27 compatible groups and 3 ambiguous groups. The 60 questions cover
-15 factual, 12 multi-document, 12 conflict, 9 timeline and 12 abstention tests.
-
-After first setup, rebuild and verify from the root with PowerShell.
-
-```powershell
-.\.venv\Scripts\python.exe scripts/generate.py
-.\.venv\Scripts\python.exe scripts/validate.py
-.\.venv\Scripts\python.exe -m pytest -q backend evaluation
-```
-
-Generation is deterministic and replaces generated files. Only the selected
-case's datasets/synthetic/<case>/evidence/ folder is eligible for future
-indexing. Keep evaluation/ private from retrieval. See [dataset documentation](docs/dataset.md)
-for schemas, limitations and scoring. A discrepancy alone proves no wrongdoing.
-
-## Phase 3 evidence ingestion
-
-Install requirements in the existing root virtual environment and start the
-backend as above. In a second PowerShell terminal run the following commands.
-
-```powershell
-$base = "http://127.0.0.1:8000/api/cases"
-Invoke-RestMethod -Uri $base
-foreach ($case in @("CASE001", "CASE002", "CASE003")) {
-    Invoke-RestMethod -Method Post -Uri "$base/$case/ingest"
-}
-Invoke-RestMethod -Uri "$base/CASE001/ingestion-status"
-Invoke-RestMethod -Uri "$base/CASE001/documents?limit=10"
-Invoke-RestMethod -Uri "$base/CASE001/chunks?limit=5&offset=0"
-.\.venv\Scripts\python.exe -m pytest -q
-```
-
-The supplied cases produce 30 documents and 72 chunks in the ignored local
-veritrace.sqlite3 database. Re-ingest after source changes. Scanned PDFs
-require separate OCR. See [ingestion documentation](docs/ingestion.md) for
-API behavior, schemas, integrity semantics, citation conventions and limits.
-
-## Phase 4 hybrid retrieval
-
-Install requirements, ingest each case, then POST /api/cases/{case_id}/index.
-Search via POST /api/cases/{case_id}/search with a JSON query, mode (semantic,
-bm25, or hybrid) and top_k. GET /api/cases/{case_id}/index-status checks
-freshness against SQLite. Index again after ingestion changes. Local Chroma
-data is Git-ignored. MiniLM runs on CPU and requires an initial model download.
-No API key is needed.
-
-See [retrieval setup and commands](docs/retrieval.md) for examples, evaluation
-and full inference tests. Run the offline benchmark from the repository root.
-
-```powershell
-.\.venv\Scripts\python.exe -m scripts.evaluate_retrieval
-```
-
-Outputs include a [performance comparison](evaluation/retrieval.md) and
-[per-query JSON](evaluation/retrieval.json). Retrieval scores measure relevance.
-
-## Phase 5 evidence-grounded assistant
-
-Install requirements in the root .venv, configure one provider in the process
-environment or a private root .env and follow [RAG setup](docs/rag.md).
-Use LLM_PROVIDER=openai or LLM_PROVIDER=gemini with the corresponding API key
-and account-accessible model ID. The existing local retrieval API works without
-an LLM configuration.
-
-Check GET /api/llm/status before calling POST /api/cases/{case_id}/ask.
-Asking sends fictional evidence to the selected provider and can incur charges.
-The default evaluation is local only.
-
-```powershell
-.\.venv\Scripts\python.exe -m scripts.evaluate_rag
-```
-
-## Phase 6 cross-document discrepancies
-
-[Model setup, API examples and human review](docs/contradictions.md) describe
-how to analyze each ingested case with local rules and optional three-way NLI.
-POST /api/cases/{case_id}/contradictions/analyze runs hybrid analysis by default.
-GET /api/cases/{case_id}/contradictions lists review items. The assistant
-can retrieve linked source excerpts outside its initial search results.
-
-The supplied evidence produced 115 facts including six derived relationships,
-32 possible discrepancies and 30 event/property clusters. These are review
-leads. The offline benchmark reported 25 unresolved controls for both rules
-and hybrid. See the [comparison](evaluation/contradictions.md) and
-[per-group results](evaluation/contradictions.json).
-
-```powershell
-.\.venv\Scripts\python.exe -m scripts.evaluate_contradictions
-```
-
-## Phase 7 verified answers
-
-The existing ask route now validates original source versions, checks
-individual claims, and can make one additional provider call after targeted
-retrieval. See [validation setup, API examples and limitations](docs/validation.md).
-Use the returned query_id with the validation and citations GET routes.
-
-The [offline comparison](evaluation/validation.md) uses an extractive mock.
-Read the [manual sample review](evaluation/validation_review.md) alongside
-the [machine-readable results](evaluation/validation.json). Reproduce it
-with the local indexes and the server stopped.
-
-```powershell
-.\.venv\Scripts\python.exe -m scripts.evaluate_validation
-```
-
-## Phase 8 investigation timeline and evidence graph
-
-Run the API after ingestion. Both projections use the existing local facts,
-source references and review states. Generating either projection also
-updates the other. No live LLM is required for graph and timeline browsing.
-
-```powershell
-$case = "http://127.0.0.1:8000/api/cases/CASE001"
-Invoke-RestMethod -Method Post "$case/timeline/generate"
-Invoke-RestMethod "$case/timeline?timing=normalized"
-Invoke-RestMethod "$case/graph?node_type=Transaction"
-.\.venv\Scripts\python.exe -m scripts.evaluate_investigation
-```
-
-See [time handling and filters](docs/timeline.md),
-[NetworkX traversal and Cytoscape elements](docs/knowledge_graph.md) and
-[offline evaluation](evaluation/investigation.md). The supplied cases have
-93 event-related records including 26 normalized timeline points. Unordered
-assertions are preserved separately from dated events. Graph connections and
-conflicting accounts require human review.
+- Text-bearing PDFs only. Scanned pages need OCR. The explorer shows extracted excerpts. A hash verifies content consistency, not authenticity.
+- Retrieval can miss evidence. Dates, aliases and units can be ambiguous. Reviewers must resolve competing claims. Unsupported queries can still return search hits.
+- Session history resets on reload. Some lists request up to 100 records. The demo assumes a trusted local operator.
+- Before wider use, add authorization, protected storage, maintained browser tests, pagination and independent evaluation on appropriately governed data.
